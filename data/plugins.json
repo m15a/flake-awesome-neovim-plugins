@@ -29,18 +29,18 @@
   },
   {
     "created_at": "2026-04-13T21:59:19+02:00",
-    "date": "2026-10-04",
+    "date": "2026-12-13",
     "description": "Minimal Multi database (SQL, NoSQL, Graph) client for Neovim (Native & ODBC) ",
     "homepage": "https://codeberg.org/javy/nvim-dbeer",
-    "last_commit_at": "2026-10-04T06:11:21+02:00",
+    "last_commit_at": "2026-12-13T10:35:07-03:00",
     "owner": "javy",
     "repo": "nvim-dbeer",
-    "rev": "094154a5b3ef84902fe06de36315f2c5c1bc1173",
-    "sha256": "sha256-/dLc9nMW+wai3VF+rgGCYZ6LKNT5/CAoZYoaSWOeSMY=",
+    "rev": "fb62a189186c85157424b0b4548a3e013a83e888",
+    "sha256": "sha256-RVG9NqjPThqBJoFuNdTox3QQbn5ILm2JcoRz2c30LzY=",
     "site": "codeberg.org",
     "stars_count": 0,
-    "updated_at": "2026-10-04T06:11:23+02:00",
-    "url": "https://codeberg.org/caskstrength/nvim-dbeer/archive/094154a5b3ef84902fe06de36315f2c5c1bc1173.tar.gz"
+    "updated_at": "2026-12-13T14:35:18+01:00",
+    "url": "https://codeberg.org/caskstrength/nvim-dbeer/archive/fb62a189186c85157424b0b4548a3e013a83e888.tar.gz"
   },
   {
     "created_at": "2026-04-13T20:35:28+02:00",
@@ -144,18 +144,18 @@
   },
   {
     "created_at": "2025-12-13T15:40:20+01:00",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "description": "A fast static note set generator with extra features",
     "homepage": "https://codeberg.org/losch/ztl",
-    "last_commit_at": "2026-12-12T10:10:46Z",
+    "last_commit_at": "2026-12-13T16:51:42Z",
     "owner": "losch",
     "repo": "ztl",
-    "rev": "2f48ab1c47c624fe5c34ac91877da22eab6d1225",
-    "sha256": "sha256-g2QStyqZaHW4S4KTRJ692aVgxt79XOUmec3+Csp6fz4=",
+    "rev": "70850c9eac60da083d64a30bd667b3a87dc2215f",
+    "sha256": "sha256-yX177n/zfO3//qXA2ywpUoYbNtroZYAQoIeenPfLJOU=",
     "site": "codeberg.org",
     "stars_count": 1,
-    "updated_at": "2026-12-12T11:11:24+01:00",
-    "url": "https://codeberg.org/losch/ztl/archive/2f48ab1c47c624fe5c34ac91877da22eab6d1225.tar.gz"
+    "updated_at": "2026-12-13T17:52:05+01:00",
+    "url": "https://codeberg.org/losch/ztl/archive/70850c9eac60da083d64a30bd667b3a87dc2215f.tar.gz"
   },
   {
     "created_at": "2026-01-02T04:20:49+01:00",
@@ -386,7 +386,6 @@
     "created_at": "2024-05-11T06:01:45Z",
     "date": "2026-12-13",
     "description": "A Dracula-inspired colorscheme for Neovim",
-    "last_commit_at": "2026-12-13T02:44:41Z",
     "license": "MIT",
     "owner": "2giosangmitom",
     "repo": "nightfall.nvim",
@@ -491,8 +490,8 @@
     "rev": "365e2ace0f619164ae6fd2f6f1d2807775dd6849",
     "sha256": "sha256-g8FFHF5FP0xAfl3ZGkVdI3QxrCDOCr27aWjXC7rk59A=",
     "site": "github.com",
-    "stars_count": 2123,
-    "updated_at": "2026-12-12T16:44:51Z",
+    "stars_count": 2125,
+    "updated_at": "2026-12-13T12:16:32Z",
     "url": "https://github.com/3rd/image.nvim/archive/365e2ace0f619164ae6fd2f6f1d2807775dd6849.tar.gz"
   },
   {
@@ -744,8 +743,8 @@
     "rev": "5c9d924a4c75c130a1c812ee3e240d78a92d2c3a",
     "sha256": "sha256-AaB7rkjw500JOdfwysYSLjinASzpPzhJ066pbzNtM7U=",
     "site": "github.com",
-    "stars_count": 183,
-    "updated_at": "2026-12-08T13:21:56Z",
+    "stars_count": 182,
+    "updated_at": "2026-12-13T10:02:10Z",
     "url": "https://github.com/Aejkatappaja/cendre/archive/5c9d924a4c75c130a1c812ee3e240d78a92d2c3a.tar.gz"
   },
   {
@@ -802,8 +801,8 @@
     "rev": "d17a2f73689f47359025804a41b9a9451acf5286",
     "sha256": "sha256-wvGZGCONroSHPkbh7Vp2cQxYOrlFj6TD1yX3LAj9Zys=",
     "site": "github.com",
-    "stars_count": 1083,
-    "updated_at": "2026-12-07T18:00:45Z",
+    "stars_count": 1082,
+    "updated_at": "2026-12-13T14:45:41Z",
     "url": "https://github.com/AlexvZyl/nordic.nvim/archive/d17a2f73689f47359025804a41b9a9451acf5286.tar.gz"
   },
   {
@@ -1008,7 +1007,6 @@
     "created_at": "2024-08-27T00:04:46Z",
     "date": "2026-12-12",
     "description": "A lazy-loading library for neovim, inspired by, but different from, nvim-neorocks/lz.n",
-    "last_commit_at": "2026-12-12T15:03:09Z",
     "license": "GPL-2.0",
     "owner": "BirdeeHub",
     "repo": "lze",
@@ -1043,8 +1041,8 @@
     "rev": "ae11f6cb469ee5547cd0e076ecb41d74a7322cb8",
     "sha256": "sha256-qGLlH6pOaz8UyLZwNAFF/cX9e9Fad9Pm0A0yUjhjKoc=",
     "site": "github.com",
-    "stars_count": 698,
-    "updated_at": "2026-12-07T18:34:48Z",
+    "stars_count": 697,
+    "updated_at": "2026-12-13T08:09:08Z",
     "url": "https://github.com/CRAG666/code_runner.nvim/archive/ae11f6cb469ee5547cd0e076ecb41d74a7322cb8.tar.gz"
   },
   {
@@ -1286,8 +1284,8 @@
     "rev": "5819bbe2d9421c927eca99d818513b2415aebe60",
     "sha256": "sha256-b6FJwMmz6jAGkjqF0GgQculDlqKo1e0srJMCW8893HA=",
     "site": "github.com",
-    "stars_count": 1167,
-    "updated_at": "2026-12-10T16:26:49Z",
+    "stars_count": 1168,
+    "updated_at": "2026-12-13T18:24:57Z",
     "url": "https://github.com/CosmicNvim/CosmicNvim/archive/5819bbe2d9421c927eca99d818513b2415aebe60.tar.gz"
   },
   {
@@ -1425,8 +1423,8 @@
     "rev": "c8e1f574d4a3a839dde73a87bdc319a62ee1e559",
     "sha256": "sha256-/rhGsl1I99wodkT6fA+gJv81JPogJ79PFQ5nYwYfuco=",
     "site": "github.com",
-    "stars_count": 1523,
-    "updated_at": "2026-12-12T10:18:22Z",
+    "stars_count": 1522,
+    "updated_at": "2026-12-13T19:28:24Z",
     "url": "https://github.com/David-Kunz/gen.nvim/archive/c8e1f574d4a3a839dde73a87bdc319a62ee1e559.tar.gz"
   },
   {
@@ -1534,15 +1532,14 @@
     "date": "2026-12-12",
     "description": "Actively maintained fork of ahmedkhalf/project.nvim. Detects and chdirs to the project root, with its own UI, provides lualine component, supports oil.nvim, includes pickers for telescope, snacks, fzf-lua, and picker.nvim.",
     "homepage": "https://luarocks.org/modules/drkjeff16/project.nvim",
-    "last_commit_at": "2026-12-12T17:16:22Z",
     "license": "GPL-2.0",
     "owner": "DrKJeff16",
     "repo": "project.nvim",
     "rev": "2d0bde937c10baff418f27092cdbff9101cae3ac",
     "sha256": "sha256-E8sRqR6LkELbPP6sYqe+O9hvuXFqU7+YS5zmM0CJ6wM=",
     "site": "github.com",
-    "stars_count": 206,
-    "updated_at": "2026-12-03T13:20:34Z",
+    "stars_count": 205,
+    "updated_at": "2026-12-13T08:09:14Z",
     "url": "https://github.com/DrKJeff16/project.nvim/archive/2d0bde937c10baff418f27092cdbff9101cae3ac.tar.gz"
   },
   {
@@ -1571,8 +1568,8 @@
     "rev": "230ad1fa651e0459c9a16fc59c328855604cc4e0",
     "sha256": "sha256-CAjgejakIZiXBqCFntQYzQpKLpcfDxCLarstXZZQ3Uw=",
     "site": "github.com",
-    "stars_count": 231,
-    "updated_at": "2026-12-06T17:13:37Z",
+    "stars_count": 232,
+    "updated_at": "2026-12-14T00:04:30Z",
     "url": "https://github.com/DrKJeff16/wezterm-types/archive/230ad1fa651e0459c9a16fc59c328855604cc4e0.tar.gz"
   },
   {
@@ -1599,8 +1596,8 @@
     "rev": "1606e9d5d04ff254023c3f3c62842d065708d6d3",
     "sha256": "sha256-Hh4vBpDLEE9+pOibb/hD2NtZXIlMHQhzKpvKCdu/iKI=",
     "site": "github.com",
-    "stars_count": 2109,
-    "updated_at": "2026-12-07T21:08:33Z",
+    "stars_count": 2108,
+    "updated_at": "2026-12-13T19:28:23Z",
     "url": "https://github.com/Eandrju/cellular-automaton.nvim/archive/1606e9d5d04ff254023c3f3c62842d065708d6d3.tar.gz"
   },
   {
@@ -1613,8 +1610,8 @@
     "rev": "4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a",
     "sha256": "sha256-Mup7czcfTsRpU1snGtwdagbZfvZ1RQDAQFaiH2GTqnc=",
     "site": "github.com",
-    "stars_count": 4109,
-    "updated_at": "2026-12-12T08:46:37Z",
+    "stars_count": 4110,
+    "updated_at": "2026-12-13T17:13:43Z",
     "url": "https://github.com/EdenEast/nightfox.nvim/archive/4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a.tar.gz"
   },
   {
@@ -1726,8 +1723,8 @@
     "rev": "821b570b526dbb05b57aa4ded578b709a704a38a",
     "sha256": "sha256-lQcll3TQF2h0+g+TKlvtMD61yca1jqjM5ihcREv6cJk=",
     "site": "github.com",
-    "stars_count": 1289,
-    "updated_at": "2026-12-07T08:37:56Z",
+    "stars_count": 1288,
+    "updated_at": "2026-12-14T05:09:52Z",
     "url": "https://github.com/Exafunction/windsurf.nvim/archive/821b570b526dbb05b57aa4ded578b709a704a38a.tar.gz"
   },
   {
@@ -1868,8 +1865,8 @@
     "rev": "9c79815dfd31726119b44a71c0654377be01d3c2",
     "sha256": "sha256-K+RaTZK+KkL7BxvBuk3tBEMAyXBPOb8Uu1rjWaHmlss=",
     "site": "github.com",
-    "stars_count": 66,
-    "updated_at": "2026-11-28T15:41:09Z",
+    "stars_count": 65,
+    "updated_at": "2026-12-13T15:18:33Z",
     "url": "https://github.com/HawkinsT/pathfinder.nvim/archive/9c79815dfd31726119b44a71c0654377be01d3c2.tar.gz"
   },
   {
@@ -1898,7 +1895,7 @@
     "sha256": "sha256-eut4z1JtKSKUyDJCp/RYgXzWeYHSbWVfIojoluQzdo4=",
     "site": "github.com",
     "stars_count": 903,
-    "updated_at": "2026-12-07T18:08:26Z",
+    "updated_at": "2026-12-13T20:22:39Z",
     "url": "https://github.com/HiPhish/rainbow-delimiters.nvim/archive/65734f76783705255d9ede8a6e4692e1572801a5.tar.gz"
   },
   {
@@ -1963,7 +1960,6 @@
     "created_at": "2025-10-19T17:15:35Z",
     "date": "2026-12-12",
     "description": "A fuzzy search Neovim plugin with Smith Waterman algo in C and SIMD ",
-    "last_commit_at": "2026-12-12T23:18:55Z",
     "license": "MIT",
     "owner": "Irdis",
     "repo": "swimd",
@@ -1998,8 +1994,8 @@
     "rev": "a02b14173941ef4ea4f12cbb6eebfef8555b7232",
     "sha256": "sha256-eMd/WDJmKEliM+X2R62c5wXoa9B42yp2mRWYyG9kT4U=",
     "site": "github.com",
-    "stars_count": 251,
-    "updated_at": "2026-12-07T18:11:29Z",
+    "stars_count": 250,
+    "updated_at": "2026-12-13T08:09:33Z",
     "url": "https://github.com/Iron-E/nvim-highlite/archive/a02b14173941ef4ea4f12cbb6eebfef8555b7232.tar.gz"
   },
   {
@@ -2124,8 +2120,8 @@
     "rev": "4f1f129262d6e54f1ededce056b59b54c096f81c",
     "sha256": "sha256-uunQCnhfWHnTfZBr6ti8V/sZjsUY7M4VcE6HFyC3QR8=",
     "site": "github.com",
-    "stars_count": 92,
-    "updated_at": "2026-11-28T15:38:16Z",
+    "stars_count": 91,
+    "updated_at": "2026-12-13T14:09:26Z",
     "url": "https://github.com/Kaiser-Yang/blink-cmp-git/archive/4f1f129262d6e54f1ededce056b59b54c096f81c.tar.gz"
   },
   {
@@ -2173,17 +2169,18 @@
   },
   {
     "created_at": "2024-03-30T02:54:45Z",
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "description": "A lightweight markdown format plugin like vim-table-mode but write in lua",
+    "last_commit_at": "2026-12-13T21:04:52Z",
     "license": "MIT",
     "owner": "Kicamon",
     "repo": "markdown-table-mode.nvim",
-    "rev": "e75c35486fc0d29ae703a11ff8a9639b53e7d913",
-    "sha256": "sha256-xyQm7usEOo+QaSWQJzcnBIR8muagYVT/UQXgOyLiNeE=",
+    "rev": "140a33116828786ac0203bfc9f7a41ea49f41839",
+    "sha256": "sha256-/Q6LSTRrSZEQGIwaJsPqyXtduviMROaQZuaWANU6HDc=",
     "site": "github.com",
-    "stars_count": 111,
-    "updated_at": "2026-12-12T16:11:45Z",
-    "url": "https://github.com/Kicamon/markdown-table-mode.nvim/archive/e75c35486fc0d29ae703a11ff8a9639b53e7d913.tar.gz"
+    "stars_count": 110,
+    "updated_at": "2026-12-13T08:09:46Z",
+    "url": "https://github.com/Kicamon/markdown-table-mode.nvim/archive/140a33116828786ac0203bfc9f7a41ea49f41839.tar.gz"
   },
   {
     "created_at": "2025-06-10T17:45:37Z",
@@ -2266,8 +2263,8 @@
     "rev": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
     "sha256": "sha256-5wJUOn77/sPZse/3UdAZVYjnfZMEWawG2xm7iD9fjQA=",
     "site": "github.com",
-    "stars_count": 4568,
-    "updated_at": "2026-12-13T06:38:19Z",
+    "stars_count": 4577,
+    "updated_at": "2026-12-14T06:57:38Z",
     "url": "https://github.com/L3MON4D3/LuaSnip/archive/8f449f085441b134cc7c14f7b4cb55b881f6871a.tar.gz"
   },
   {
@@ -2310,8 +2307,8 @@
     "rev": "855de2264b7522ee0946c75127acc2ddca674e1b",
     "sha256": "sha256-+ZJBcjDNKj/aOPw+ZEEvBxYGYueRJU8Bp5isU3K0zg8=",
     "site": "github.com",
-    "stars_count": 27981,
-    "updated_at": "2026-12-12T19:39:24Z",
+    "stars_count": 27987,
+    "updated_at": "2026-12-13T19:51:22Z",
     "url": "https://github.com/LazyVim/LazyVim/archive/855de2264b7522ee0946c75127acc2ddca674e1b.tar.gz"
   },
   {
@@ -2522,8 +2519,8 @@
     "rev": "aa51c20f3404cb482e9c6fd6e5e4a4bf5b1612aa",
     "sha256": "sha256-p3UTBI5O1TiE2jSm50TxSSForeo8qvOb1w5oH0yKVD8=",
     "site": "github.com",
-    "stars_count": 19236,
-    "updated_at": "2026-12-12T10:18:40Z",
+    "stars_count": 19234,
+    "updated_at": "2026-12-13T22:32:51Z",
     "url": "https://github.com/LunarVim/LunarVim/archive/aa51c20f3404cb482e9c6fd6e5e4a4bf5b1612aa.tar.gz"
   },
   {
@@ -2551,7 +2548,7 @@
     "sha256": "sha256-lXcaG7XZA6rUzoiA2AGt/W1owSvGAFAA6+rlxrSz9WU=",
     "site": "github.com",
     "stars_count": 2040,
-    "updated_at": "2026-12-12T12:55:41Z",
+    "updated_at": "2026-12-13T15:32:31Z",
     "url": "https://github.com/MagicDuck/grug-far.nvim/archive/91b7e58b6ffc6ddad5acb7a7c1df21257724449e.tar.gz"
   },
   {
@@ -2564,8 +2561,8 @@
     "rev": "d10d0350cd8873bb893eeb654d8ad51d879ad8e6",
     "sha256": "sha256-muQs4Bgk8Hrgflm2NQxZbRMuuBwf3o2J7DKLCKFLoAY=",
     "site": "github.com",
-    "stars_count": 95,
-    "updated_at": "2026-12-12T03:39:58Z",
+    "stars_count": 94,
+    "updated_at": "2026-12-14T05:14:30Z",
     "url": "https://github.com/Malick-Tammal/chroma.nvim/archive/d10d0350cd8873bb893eeb654d8ad51d879ad8e6.tar.gz"
   },
   {
@@ -2621,8 +2618,8 @@
     "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
     "sha256": "sha256-6uTImLLzXvZ2e63zLDSotGh6isQisXZ6YyEx6iaj0M8=",
     "site": "github.com",
-    "stars_count": 5330,
-    "updated_at": "2026-12-13T01:50:11Z",
+    "stars_count": 5331,
+    "updated_at": "2026-12-14T02:29:47Z",
     "url": "https://github.com/MeanderingProgrammer/render-markdown.nvim/archive/d0eec75532054052517b493f70d9e804fb40a35c.tar.gz"
   },
   {
@@ -2644,7 +2641,6 @@
     "date": "2026-12-06",
     "description": "Lightweight Neovim Lua plugin for Zero Shot — in-place visual-selection rewriting and 996-lens Telescope/fzf-lua picker.",
     "homepage": "https://zeroshot.now",
-    "last_commit_at": "2026-12-06T15:43:43Z",
     "license": "MIT",
     "owner": "MikeClintonAI",
     "repo": "zeroshot.nvim",
@@ -2909,17 +2905,18 @@
   },
   {
     "created_at": "2026-09-02T06:41:47Z",
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "description": "Pipe a selection, motion, or text object through a shell command",
+    "last_commit_at": "2026-12-14T01:36:26Z",
     "license": "MIT",
     "owner": "Nagato-Yuzuru",
     "repo": "bang.nvim",
-    "rev": "ecebcee89d551527168cfb0cba6e9dcf2474251d",
-    "sha256": "sha256-m0HRQA5iyieqO6AC58TQl90lDrFChgyIvQWPqw7XgzM=",
+    "rev": "19900e314cbc86b6f38df7097a7ac45b8b4b053a",
+    "sha256": "sha256-QCLbwoLmioVvw5WK1RU16rHkcKYmKF1n8/+Z522Ih4o=",
     "site": "github.com",
     "stars_count": 10,
     "updated_at": "2026-11-09T03:29:44Z",
-    "url": "https://github.com/Nagato-Yuzuru/bang.nvim/archive/ecebcee89d551527168cfb0cba6e9dcf2474251d.tar.gz"
+    "url": "https://github.com/Nagato-Yuzuru/bang.nvim/archive/19900e314cbc86b6f38df7097a7ac45b8b4b053a.tar.gz"
   },
   {
     "archived": true,
@@ -2960,8 +2957,8 @@
     "rev": "cfc6900807fdd7b0da77dfdb4ecba8a3cb06ed9e",
     "sha256": "sha256-O+T4zsCF9Ol2rZGBwaTQS6d+0ZuRLcin64stu3oCYdE=",
     "site": "github.com",
-    "stars_count": 5684,
-    "updated_at": "2026-12-12T13:35:23Z",
+    "stars_count": 5683,
+    "updated_at": "2026-12-13T19:28:19Z",
     "url": "https://github.com/NeogitOrg/neogit/archive/cfc6900807fdd7b0da77dfdb4ecba8a3cb06ed9e.tar.gz"
   },
   {
@@ -3005,8 +3002,8 @@
     "rev": "a780a9a817cdec2a64a089012c17066f94ff57e2",
     "sha256": "sha256-xvg5gLM6uJRn/HqCMoRVaqeKq0zMDWziXl6HGxLsUU4=",
     "site": "github.com",
-    "stars_count": 727,
-    "updated_at": "2026-12-07T18:34:51Z",
+    "stars_count": 726,
+    "updated_at": "2026-12-13T19:25:15Z",
     "url": "https://github.com/NormalNvim/NormalNvim/archive/a780a9a817cdec2a64a089012c17066f94ff57e2.tar.gz"
   },
   {
@@ -3067,17 +3064,18 @@
   },
   {
     "created_at": "2024-06-25T14:18:39Z",
-    "date": "2026-12-02",
+    "date": "2026-12-14",
     "description": "A hackable markdown, Typst, latex, html(inline) & Asciidoc previewer for Neovim",
+    "last_commit_at": "2026-12-14T03:44:55Z",
     "license": "Apache-2.0",
     "owner": "OXY2DEV",
     "repo": "markview.nvim",
-    "rev": "120f9a1811e61859e3c68d7b0eae474068b41b95",
-    "sha256": "sha256-yMPb5RsS32QpKHs5N7HT4/coSYO+309cTXx5sj3LCDQ=",
+    "rev": "d4c9758ab78e4c23dcb5137becdc23c6c13cb81d",
+    "sha256": "sha256-lFTGVi2hUcVW3bgZYORgLoTreXvwevqVJHmp2PgT36I=",
     "site": "github.com",
-    "stars_count": 3722,
-    "updated_at": "2026-12-11T16:25:54Z",
-    "url": "https://github.com/OXY2DEV/markview.nvim/archive/120f9a1811e61859e3c68d7b0eae474068b41b95.tar.gz"
+    "stars_count": 3725,
+    "updated_at": "2026-12-14T06:46:36Z",
+    "url": "https://github.com/OXY2DEV/markview.nvim/archive/d4c9758ab78e4c23dcb5137becdc23c6c13cb81d.tar.gz"
   },
   {
     "created_at": "2025-04-03T06:01:59Z",
@@ -3133,8 +3131,8 @@
     "rev": "7a4ba217167fee57e9bf175405636ced49aa9f83",
     "sha256": "sha256-Wi4Un56EmNThXZ5B7Vj0TphVbznenHdqz0tHCQH/Imc=",
     "site": "github.com",
-    "stars_count": 369,
-    "updated_at": "2026-12-11T19:52:24Z",
+    "stars_count": 370,
+    "updated_at": "2026-12-13T23:13:26Z",
     "url": "https://github.com/Olical/nfnl/archive/7a4ba217167fee57e9bf175405636ced49aa9f83.tar.gz"
   },
   {
@@ -3268,7 +3266,6 @@
     "date": "2026-12-01",
     "description": "Small, documented Neovim starter config in Lua for Neovim 0.12+: built-in vim.pack plugin manager, native LSP with Mason, blink.cmp completion, Telescope fuzzy search, Treesitter, formatting and git signs. Every line explained.",
     "homepage": "https://ralpberry-labs.github.io/neovim-starter-config/",
-    "last_commit_at": "2026-12-01T08:23:09Z",
     "license": "MIT",
     "owner": "Ralpberry-Labs",
     "repo": "neovim-starter-config",
@@ -3324,7 +3321,6 @@
     "created_at": "2024-11-27T11:59:20Z",
     "date": "2026-12-12",
     "description": "A Neovim plugin for seamless integration with Jupyter Notebooks through Jupyter Ascending",
-    "last_commit_at": "2026-12-12T22:28:35Z",
     "license": "MIT",
     "owner": "RitschAlex",
     "repo": "jupyter_ascending.nvim",
@@ -3365,19 +3361,19 @@
   },
   {
     "created_at": "2026-01-03T07:08:09Z",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "description": "TakaTime is a blazingly fast, privacy-first coding activity tracker and the open-source, self-hosted alternative to WakaTime.  Track your development activity across Neovim, VS Code, JetBrains IDEs, and Antigravity while generating rich analytics, beautiful dashboards, and GitHub profile statistics—all powered by your own MongoDB database.",
     "homepage": "https://rtarun3606k.github.io/TakaTime/",
-    "last_commit_at": "2026-12-13T00:14:57Z",
+    "last_commit_at": "2026-12-14T00:14:55Z",
     "license": "MIT",
     "owner": "Rtarun3606k",
     "repo": "TakaTime",
-    "rev": "56e369818a1d0cfe5c0a964a856227416131c659",
-    "sha256": "sha256-mE3EyCWlCtXmtyHMMw2p4rPK+av+zWRydEWrpQEqOwM=",
+    "rev": "b559ae3ed7ff4f74163f2e7f1d8d8e2b8577ad56",
+    "sha256": "sha256-xgBPzN5w/KU5sxgyq/nNvDHcn0w8lE0QjbAxbWbuFtw=",
     "site": "github.com",
     "stars_count": 105,
     "updated_at": "2026-12-07T12:06:19Z",
-    "url": "https://github.com/Rtarun3606k/takatime/archive/56e369818a1d0cfe5c0a964a856227416131c659.tar.gz"
+    "url": "https://github.com/Rtarun3606k/takatime/archive/b559ae3ed7ff4f74163f2e7f1d8d8e2b8577ad56.tar.gz"
   },
   {
     "created_at": "2023-05-17T12:35:13Z",
@@ -3544,8 +3540,8 @@
     "rev": "4dd53aab60982f1f75848aec5e6214986263325e",
     "sha256": "sha256-JUj8QfSQUsjy4Mqh02nHtZnTy3QT8hNKsjIeHIiM2kk=",
     "site": "github.com",
-    "stars_count": 93,
-    "updated_at": "2026-11-20T18:31:12Z",
+    "stars_count": 92,
+    "updated_at": "2026-12-13T19:49:52Z",
     "url": "https://github.com/SergioRibera/cmp-dotenv/archive/4dd53aab60982f1f75848aec5e6214986263325e.tar.gz"
   },
   {
@@ -3601,8 +3597,8 @@
     "rev": "cf33bb88303ad10be251e0559dfd30bc8829373c",
     "sha256": "sha256-wSNxK9ZW+QbHH+lkzRJZnEonJa/13aIwATOyBya++30=",
     "site": "github.com",
-    "stars_count": 187,
-    "updated_at": "2026-12-07T18:11:15Z",
+    "stars_count": 186,
+    "updated_at": "2026-12-13T23:57:17Z",
     "url": "https://github.com/SidOfc/carbon.nvim/archive/cf33bb88303ad10be251e0559dfd30bc8829373c.tar.gz"
   },
   {
@@ -3620,6 +3616,21 @@
     "stars_count": 17,
     "updated_at": "2026-10-20T05:55:34Z",
     "url": "https://github.com/Silletr/LazyDeveloperHelper/archive/dc7a9b137eee8b14c337103e1df13a3ed5e828e2.tar.gz"
+  },
+  {
+    "created_at": "2023-03-20T11:28:42Z",
+    "date": "2026-12-13",
+    "description": "A simple popup display that provides breadcrumbs feature using LSP server",
+    "last_commit_at": "2026-12-13T02:04:03Z",
+    "license": "Apache-2.0",
+    "owner": "SmiteshP",
+    "repo": "nvim-navbuddy",
+    "rev": "6ad04b7269d6f3f8f6c1aa044af39c23dc3ceaac",
+    "sha256": "sha256-f84WWEenqjUcV7awRKQnHPq4Z4dqHn/PEkP6PfyweVQ=",
+    "site": "github.com",
+    "stars_count": 881,
+    "updated_at": "2026-12-06T19:47:58Z",
+    "url": "https://github.com/SmiteshP/nvim-navbuddy/archive/6ad04b7269d6f3f8f6c1aa044af39c23dc3ceaac.tar.gz"
   },
   {
     "created_at": "2022-05-23T16:09:54Z",
@@ -3966,8 +3977,8 @@
     "rev": "1bc17e3e42ea3c46b33c0bbad6a880792692a1b3",
     "sha256": "sha256-kc/LGk4m08GMd7quwJED8bGvpI6UmVMSvmJP/R9H8t8=",
     "site": "github.com",
-    "stars_count": 9243,
-    "updated_at": "2026-12-12T10:18:19Z",
+    "stars_count": 9242,
+    "updated_at": "2026-12-13T23:52:43Z",
     "url": "https://github.com/ThePrimeagen/harpoon/archive/1bc17e3e42ea3c46b33c0bbad6a880792692a1b3.tar.gz"
   },
   {
@@ -4003,7 +4014,6 @@
     "date": "2026-12-12",
     "description": "Neovim color scheme with terminal-wide contrib themes",
     "homepage": "https://rhau.se/token/",
-    "last_commit_at": "2026-12-12T08:54:45Z",
     "license": "BSD-3-Clause",
     "owner": "ThorstenRhau",
     "repo": "token",
@@ -4281,8 +4291,8 @@
     "rev": "7cf5ceb69a6bbea547f97397fa5310b1571eb03a",
     "sha256": "sha256-/ulOchU3CAiedzQl+uUM5qrREBIefzv1XF2T0Txtu+w=",
     "site": "github.com",
-    "stars_count": 213,
-    "updated_at": "2026-12-07T20:40:31Z",
+    "stars_count": 214,
+    "updated_at": "2026-12-13T19:24:41Z",
     "url": "https://github.com/X3eRo0/dired.nvim/archive/7cf5ceb69a6bbea547f97397fa5310b1571eb03a.tar.gz"
   },
   {
@@ -4477,8 +4487,8 @@
     "rev": "225b715cf7e502977e5e040219cf5009eed70ee1",
     "sha256": "sha256-CM3xRvaSjkMotEYvKTMpjjyxH6QGyUtRp78PYuercW8=",
     "site": "github.com",
-    "stars_count": 532,
-    "updated_at": "2026-12-12T08:09:11Z",
+    "stars_count": 531,
+    "updated_at": "2026-12-13T14:09:42Z",
     "url": "https://github.com/Zeioth/garbage-day.nvim/archive/225b715cf7e502977e5e040219cf5009eed70ee1.tar.gz"
   },
   {
@@ -4674,8 +4684,8 @@
     "rev": "d015f9c707916735768d19b8659fc6d33bdccf92",
     "sha256": "sha256-Fda2etm7wFI0LW89HFA6Ltoa52zWz85m9//9fmxkkgs=",
     "site": "github.com",
-    "stars_count": 192,
-    "updated_at": "2026-12-07T20:48:23Z",
+    "stars_count": 193,
+    "updated_at": "2026-12-13T11:44:32Z",
     "url": "https://github.com/adelarsq/image_preview.nvim/archive/d015f9c707916735768d19b8659fc6d33bdccf92.tar.gz"
   },
   {
@@ -4857,8 +4867,8 @@
     "rev": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
     "sha256": "sha256-VMvQM3wgxzbmuIw/1dKIJX+TMEGA5mjxtAAWu+qdI8Q=",
     "site": "github.com",
-    "stars_count": 4403,
-    "updated_at": "2026-12-13T03:07:40Z",
+    "stars_count": 4402,
+    "updated_at": "2026-12-14T01:27:46Z",
     "url": "https://github.com/akinsho/bufferline.nvim/archive/655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3.tar.gz"
   },
   {
@@ -4872,7 +4882,7 @@
     "sha256": "sha256-r8wKs9RdaAbdhew73UlKKXgw4UbukO3Jl4xxRfAgFzg=",
     "site": "github.com",
     "stars_count": 5624,
-    "updated_at": "2026-12-10T19:28:32Z",
+    "updated_at": "2026-12-13T21:08:50Z",
     "url": "https://github.com/akinsho/toggleterm.nvim/archive/9a88eae817ef395952e08650b3283726786fb5fb.tar.gz"
   },
   {
@@ -4900,8 +4910,8 @@
     "rev": "153057807410d286c556dfb043ab85a2c2f2790d",
     "sha256": "sha256-s5yZCQIbaIYfqacsvxgx1z56ucdSUDl2wF5d3Fx6OyQ=",
     "site": "github.com",
-    "stars_count": 2134,
-    "updated_at": "2026-12-11T21:58:22Z",
+    "stars_count": 2135,
+    "updated_at": "2026-12-13T08:13:50Z",
     "url": "https://github.com/akrawchyk/awesome-vim/archive/153057807410d286c556dfb043ab85a2c2f2790d.tar.gz"
   },
   {
@@ -5083,8 +5093,8 @@
     "rev": "923e7ee29d7f71cae015054ccf6a194bdce41f4d",
     "sha256": "sha256-CWTlj9gDe8Bm+xi6cnaHP/dkeu0UqIGB/HFoDFLfEOk=",
     "site": "github.com",
-    "stars_count": 44,
-    "updated_at": "2026-12-12T12:56:11Z",
+    "stars_count": 45,
+    "updated_at": "2026-12-13T12:23:12Z",
     "url": "https://github.com/alibi85/blade-runner.nvim/archive/923e7ee29d7f71cae015054ccf6a194bdce41f4d.tar.gz"
   },
   {
@@ -5413,18 +5423,19 @@
   },
   {
     "created_at": "2020-11-26T16:17:33Z",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "description": "A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, tests), a setup wizard, safe updates. Neovim 0.12+.",
     "homepage": "https://artart222.github.io/CodeArt/",
+    "last_commit_at": "2026-12-13T06:42:38Z",
     "license": "GPL-3.0",
     "owner": "artart222",
     "repo": "CodeArt",
-    "rev": "14d2c7af2304fed298c88f25c8e38e38ce0b0947",
-    "sha256": "sha256-7S9tKqWAEM6SkHHxMdienljUXHHKyzsIF7TXmR2ddds=",
+    "rev": "b60793c865116be8a212381bb29b9937242e2118",
+    "sha256": "sha256-uwyuTpgsdYhyGV30kQWJ3SVc4g/WLTYcdl4bBFiNMB8=",
     "site": "github.com",
     "stars_count": 905,
     "updated_at": "2026-12-12T20:27:46Z",
-    "url": "https://github.com/artart222/CodeArt/archive/14d2c7af2304fed298c88f25c8e38e38ce0b0947.tar.gz"
+    "url": "https://github.com/artart222/CodeArt/archive/b60793c865116be8a212381bb29b9937242e2118.tar.gz"
   },
   {
     "created_at": "2024-02-07T13:51:33Z",
@@ -5465,8 +5476,8 @@
     "rev": "ee875d76f2c06fa36ace1d0bc5fba470ccad80a0",
     "sha256": "sha256-uXJhfbdM6dSycULWSHltxq5BGiFZmcjzMiVsz8pWwps=",
     "site": "github.com",
-    "stars_count": 812,
-    "updated_at": "2026-12-07T18:12:40Z",
+    "stars_count": 813,
+    "updated_at": "2026-12-13T07:32:56Z",
     "url": "https://github.com/aserowy/tmux.nvim/archive/ee875d76f2c06fa36ace1d0bc5fba470ccad80a0.tar.gz"
   },
   {
@@ -5750,18 +5761,19 @@
   },
   {
     "created_at": "2021-10-07T07:03:15Z",
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "description": "🛍 JSON schemas for Neovim",
     "homepage": "https://schemastore.org",
+    "last_commit_at": "2026-12-13T10:00:31Z",
     "license": "Apache-2.0",
     "owner": "b0o",
     "repo": "SchemaStore.nvim",
-    "rev": "a02148073a242717b74c814b3f309ac96178d1ca",
-    "sha256": "sha256-MwGcfAaWSLT2hxuwAh3dDKlPscZDTqwl4qt7EzxXRi8=",
+    "rev": "fedd44cc5302fb574bee8342e076df752d3873e8",
+    "sha256": "sha256-L2s+fUBC8MFAbeCK21V+JjHZSww55IW1g31Dn49tCDM=",
     "site": "github.com",
     "stars_count": 1051,
     "updated_at": "2026-12-07T17:58:06Z",
-    "url": "https://github.com/b0o/SchemaStore.nvim/archive/a02148073a242717b74c814b3f309ac96178d1ca.tar.gz"
+    "url": "https://github.com/b0o/SchemaStore.nvim/archive/fedd44cc5302fb574bee8342e076df752d3873e8.tar.gz"
   },
   {
     "created_at": "2022-04-08T04:33:45Z",
@@ -5899,8 +5911,8 @@
     "rev": "ceb2ce26fe65e652201362c0969f95747eaf31ce",
     "sha256": "sha256-2FzbX6sltbH+86z0uNNhSaA6TVWQKSevQgAzYJT+pN4=",
     "site": "github.com",
-    "stars_count": 213,
-    "updated_at": "2026-12-08T12:27:35Z",
+    "stars_count": 214,
+    "updated_at": "2026-12-14T00:13:37Z",
     "url": "https://github.com/barrettruth/diffs.nvim/archive/ceb2ce26fe65e652201362c0969f95747eaf31ce.tar.gz"
   },
   {
@@ -6406,8 +6418,8 @@
     "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
     "sha256": "sha256-kqZ04zTZ05BTFoFf2XevnhJ7e8R2ubfTeY+KYbjaVOE=",
     "site": "github.com",
-    "stars_count": 7683,
-    "updated_at": "2026-12-13T03:40:48Z",
+    "stars_count": 7682,
+    "updated_at": "2026-12-13T23:49:31Z",
     "url": "https://github.com/catppuccin/nvim/archive/edefef779ab08ce1a4a404713e3012b0d202bd35.tar.gz"
   },
   {
@@ -6774,8 +6786,8 @@
     "rev": "38f74f733734566bec3b23a9dcf968a5a5559cd6",
     "sha256": "sha256-Z0cpGiFjYQdvwAOxchMSleWGWBXvoknJJWMKi9+lep0=",
     "site": "github.com",
-    "stars_count": 910,
-    "updated_at": "2026-12-07T20:47:06Z",
+    "stars_count": 908,
+    "updated_at": "2026-12-13T19:35:30Z",
     "url": "https://github.com/chrisgrieser/nvim-spider/archive/38f74f733734566bec3b23a9dcf968a5a5559cd6.tar.gz"
   },
   {
@@ -6902,8 +6914,8 @@
     "rev": "1f3d40352891b46ee27c0eea2ece767de7f1adfa",
     "sha256": "sha256-nY6AWF2nINr4Uv9N9ShwYqvyJhcSz6OUhxEMBnU7fq4=",
     "site": "github.com",
-    "stars_count": 237,
-    "updated_at": "2026-12-09T18:48:22Z",
+    "stars_count": 236,
+    "updated_at": "2026-12-13T19:48:33Z",
     "url": "https://github.com/cljoly/telescope-repo.nvim/archive/1f3d40352891b46ee27c0eea2ece767de7f1adfa.tar.gz"
   },
   {
@@ -6924,15 +6936,14 @@
     "created_at": "2025-05-21T12:35:56Z",
     "date": "2026-12-12",
     "description": "🧩 Claude Code Neovim IDE Extension",
-    "last_commit_at": "2026-12-12T14:59:05Z",
     "license": "MIT",
     "owner": "coder",
     "repo": "claudecode.nvim",
     "rev": "15e37a55c12f98e0f9e8a064192b8db513643457",
     "sha256": "sha256-tSChNXH6CgJ8X0aGJCGO6+tS215ohZ466yLzUZt3oEs=",
     "site": "github.com",
-    "stars_count": 3178,
-    "updated_at": "2026-12-13T02:58:16Z",
+    "stars_count": 3179,
+    "updated_at": "2026-12-13T09:18:12Z",
     "url": "https://github.com/coder/claudecode.nvim/archive/15e37a55c12f98e0f9e8a064192b8db513643457.tar.gz"
   },
   {
@@ -7024,15 +7035,14 @@
     "created_at": "2026-07-30T02:38:19Z",
     "date": "2026-12-09",
     "description": "easily tweak your highlights on the fly!",
-    "last_commit_at": "2026-12-09T18:27:43Z",
     "license": "MIT",
     "owner": "cosmicbuffalo",
     "repo": "tweaker.nvim",
     "rev": "9d6c3e312d0a6a133b31be7110a88b38bcc6f34e",
     "sha256": "sha256-iVJ/pPorGcv0zT0wFO4SHFvrdPI/dPvXDpoBnC+LU5c=",
     "site": "github.com",
-    "stars_count": 1,
-    "updated_at": "2026-09-10T20:56:58Z",
+    "stars_count": 2,
+    "updated_at": "2026-12-14T06:51:47Z",
     "url": "https://github.com/cosmicbuffalo/tweaker.nvim/archive/9d6c3e312d0a6a133b31be7110a88b38bcc6f34e.tar.gz"
   },
   {
@@ -7651,8 +7661,8 @@
     "rev": "928d0c2dc9606e01e2cc547196f48d2eaecf58e5",
     "sha256": "sha256-ynnlrUj7nGQrUEFBWdsxfPzFRq44YKvbw/6ahnc4fM8=",
     "site": "github.com",
-    "stars_count": 786,
-    "updated_at": "2026-12-07T21:08:33Z",
+    "stars_count": 785,
+    "updated_at": "2026-12-13T19:48:52Z",
     "url": "https://github.com/debugloop/telescope-undo.nvim/archive/928d0c2dc9606e01e2cc547196f48d2eaecf58e5.tar.gz"
   },
   {
@@ -7881,19 +7891,19 @@
   },
   {
     "created_at": "2025-07-31T22:01:49Z",
-    "date": "2026-12-05",
+    "date": "2026-12-14",
     "description": "The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS",
     "homepage": "https://fff.dmtrkovalenko.dev/",
-    "last_commit_at": "2026-12-05T00:54:46Z",
+    "last_commit_at": "2026-12-14T06:55:03Z",
     "license": "MIT",
     "owner": "dmtrKovalenko",
     "repo": "fff",
-    "rev": "00999514be020a3b5236131849c85206681cbf72",
-    "sha256": "sha256-9Dv1Z8ZdnTtzPykYvmaKyWNhrCjXBbabwjf2HZZc7K8=",
+    "rev": "0b9b39592985998a2a972d730eedb8a4ca2afc2e",
+    "sha256": "sha256-26oouRsONqU38UJBQB/IF4mG9WlLNfmOBrEX58FXSAI=",
     "site": "github.com",
-    "stars_count": 11336,
-    "updated_at": "2026-12-13T04:36:04Z",
-    "url": "https://github.com/dmtrKovalenko/fff.nvim/archive/00999514be020a3b5236131849c85206681cbf72.tar.gz"
+    "stars_count": 11341,
+    "updated_at": "2026-12-14T06:55:49Z",
+    "url": "https://github.com/dmtrKovalenko/fff.nvim/archive/0b9b39592985998a2a972d730eedb8a4ca2afc2e.tar.gz"
   },
   {
     "created_at": "2026-10-22T15:58:49Z",
@@ -7968,17 +7978,18 @@
   },
   {
     "created_at": "2026-07-22T08:13:22Z",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "description": "Neovim integration for chezmoi templates: treesitter injection, format-through-template, live preview, diagnostics, completion, picker, transparent encryption",
+    "last_commit_at": "2026-12-14T05:17:05Z",
     "license": "MIT",
     "owner": "dpezto",
     "repo": "chezmoi-template.nvim",
-    "rev": "aa3a0998d4de7dd2df311e81c6ac114b5d044325",
-    "sha256": "sha256-9t5kCQMzm8iH7VzqSgqF0iA9uUdbcUtOaRS/XwkawxE=",
+    "rev": "52e82344bf25e5a825680ba2961a86beed0d5a09",
+    "sha256": "sha256-C07pdVBRvvzqIfM2zC7skQGKeYAawF+KLzRGLflGbqY=",
     "site": "github.com",
     "stars_count": 15,
     "updated_at": "2026-11-30T00:41:52Z",
-    "url": "https://github.com/dpezto/chezmoi-template.nvim/archive/aa3a0998d4de7dd2df311e81c6ac114b5d044325.tar.gz"
+    "url": "https://github.com/dpezto/chezmoi-template.nvim/archive/52e82344bf25e5a825680ba2961a86beed0d5a09.tar.gz"
   },
   {
     "created_at": "2016-05-18T20:24:06Z",
@@ -8203,8 +8214,8 @@
     "rev": "2440d007633a5d436ebc9d2b5ef74e4fddd83f15",
     "sha256": "sha256-RnnqucTH7Ga+HVlXSJTMD7yENaMpjLYnX8vHR8mFczQ=",
     "site": "github.com",
-    "stars_count": 193,
-    "updated_at": "2026-12-07T20:43:33Z",
+    "stars_count": 192,
+    "updated_at": "2026-12-13T19:28:22Z",
     "url": "https://github.com/ellisonleao/carbon-now.nvim/archive/2440d007633a5d436ebc9d2b5ef74e4fddd83f15.tar.gz"
   },
   {
@@ -8309,18 +8320,19 @@
   },
   {
     "created_at": "2026-02-08T14:12:13Z",
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "description": "Review pull requests and manage issues across GitHub, GitLab, Bitbucket and Jira directly in Neovim.",
     "homepage": "https://atlasnvim.dev",
+    "last_commit_at": "2026-12-13T12:46:52Z",
     "license": "MIT",
     "owner": "emrearmagan",
     "repo": "atlas.nvim",
-    "rev": "6fdbb01864562823ac86b783ab7688215fce201d",
-    "sha256": "sha256-EFRj3m1AJuT+xfJYBryFSozuTANG1rxEDgJzZAr32Vk=",
+    "rev": "32215fe9ce47f8bb925cd53c61ac90e0a0c2e02a",
+    "sha256": "sha256-hykVnUS21SGNA9knvpUh/xwr/Lr7P2tvKalMwEWtE2c=",
     "site": "github.com",
     "stars_count": 434,
     "updated_at": "2026-12-13T04:02:57Z",
-    "url": "https://github.com/emrearmagan/atlas.nvim/archive/6fdbb01864562823ac86b783ab7688215fce201d.tar.gz"
+    "url": "https://github.com/emrearmagan/atlas.nvim/archive/32215fe9ce47f8bb925cd53c61ac90e0a0c2e02a.tar.gz"
   },
   {
     "created_at": "2026-02-08T16:53:37Z",
@@ -8375,8 +8387,8 @@
     "rev": "977f84bb36ed619428b1b34a02c81a1880987a3c",
     "sha256": "sha256-geYGCIU2xAo1xH3mXuU3/fWVflXrAP28yGTEy1YmdIA=",
     "site": "github.com",
-    "stars_count": 742,
-    "updated_at": "2026-12-09T23:43:39Z",
+    "stars_count": 741,
+    "updated_at": "2026-12-13T08:01:17Z",
     "url": "https://github.com/esensar/nvim-dev-container/archive/977f84bb36ed619428b1b34a02c81a1880987a3c.tar.gz"
   },
   {
@@ -8433,8 +8445,8 @@
     "rev": "574fddc3b4c8c42956b4f16d97d41e57db033a65",
     "sha256": "sha256-CNRkADXsaTlija08metdMhZTUI5IiM9bvsukjGmfwQk=",
     "site": "github.com",
-    "stars_count": 687,
-    "updated_at": "2026-12-12T20:51:18Z",
+    "stars_count": 688,
+    "updated_at": "2026-12-13T10:15:05Z",
     "url": "https://github.com/everviolet/nvim/archive/574fddc3b4c8c42956b4f16d97d41e57db033a65.tar.gz"
   },
   {
@@ -8647,8 +8659,8 @@
     "rev": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
     "sha256": "sha256-s4HntI+y4c6Jtk2Khnihu1LuVvI0AMsziWmlff4ozG4=",
     "site": "github.com",
-    "stars_count": 4291,
-    "updated_at": "2026-12-12T15:28:18Z",
+    "stars_count": 4289,
+    "updated_at": "2026-12-13T18:15:08Z",
     "url": "https://github.com/folke/flash.nvim/archive/5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a.tar.gz"
   },
   {
@@ -8662,8 +8674,8 @@
     "rev": "306a05526ada86a7b30af95c5cc81ffba93fef97",
     "sha256": "sha256-oy+pWLzCyqfh2NA39JmNgwW+0hyVoOfMtF8jsVH7hr8=",
     "site": "github.com",
-    "stars_count": 21944,
-    "updated_at": "2026-12-13T06:47:56Z",
+    "stars_count": 21956,
+    "updated_at": "2026-12-14T06:41:53Z",
     "url": "https://github.com/folke/lazy.nvim/archive/306a05526ada86a7b30af95c5cc81ffba93fef97.tar.gz"
   },
   {
@@ -8704,8 +8716,8 @@
     "rev": "b20b2a7887bd39c1a356980b45e03250f3dce49c",
     "sha256": "sha256-gv8s/NqAAQmTcru7HTL2bMPtU42E+agnjTBeDhprVTg=",
     "site": "github.com",
-    "stars_count": 1015,
-    "updated_at": "2026-12-08T08:29:49Z",
+    "stars_count": 1014,
+    "updated_at": "2026-12-13T10:27:20Z",
     "url": "https://github.com/folke/persistence.nvim/archive/b20b2a7887bd39c1a356980b45e03250f3dce49c.tar.gz"
   },
   {
@@ -8718,8 +8730,8 @@
     "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
     "sha256": "sha256-87rDAhixFIsJ1rHOpfctLpMx1KzKg4WIvFIw7e0ViGg=",
     "site": "github.com",
-    "stars_count": 8274,
-    "updated_at": "2026-12-12T16:25:46Z",
+    "stars_count": 8271,
+    "updated_at": "2026-12-14T06:42:34Z",
     "url": "https://github.com/folke/snacks.nvim/archive/c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e.tar.gz"
   },
   {
@@ -8738,17 +8750,18 @@
   },
   {
     "created_at": "2021-04-16T17:21:40Z",
-    "date": "2026-11-29",
+    "date": "2026-12-13",
     "description": "🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
+    "last_commit_at": "2026-12-13T08:00:26Z",
     "license": "Apache-2.0",
     "owner": "folke",
     "repo": "tokyonight.nvim",
-    "rev": "d8e9ca64c0b8e574051f14bf1486ecd12b81de89",
-    "sha256": "sha256-zoma6bvUMQAqxnDCh/BgACR9DCAbNVQ8cj8kKFxvUww=",
+    "rev": "d22bc9dfa46761758f9e6a92cec6b490a78f49f8",
+    "sha256": "sha256-QKnAmKmtYofkLx6pb9sdW69GJ4FeWNOjo8+EutLJhEs=",
     "site": "github.com",
-    "stars_count": 8412,
-    "updated_at": "2026-12-12T20:31:19Z",
-    "url": "https://github.com/folke/tokyonight.nvim/archive/d8e9ca64c0b8e574051f14bf1486ecd12b81de89.tar.gz"
+    "stars_count": 8417,
+    "updated_at": "2026-12-14T03:19:36Z",
+    "url": "https://github.com/folke/tokyonight.nvim/archive/d22bc9dfa46761758f9e6a92cec6b490a78f49f8.tar.gz"
   },
   {
     "created_at": "2021-04-21T22:12:24Z",
@@ -8760,8 +8773,8 @@
     "rev": "2013559c707ee997a205b29fb21cdde058bb9ad7",
     "sha256": "sha256-7CS2B/jXsMLrXMMt32MmvlRhIWJmhZqh7cNat9E0eVk=",
     "site": "github.com",
-    "stars_count": 7064,
-    "updated_at": "2026-12-13T06:15:48Z",
+    "stars_count": 7067,
+    "updated_at": "2026-12-13T20:11:41Z",
     "url": "https://github.com/folke/trouble.nvim/archive/2013559c707ee997a205b29fb21cdde058bb9ad7.tar.gz"
   },
   {
@@ -8788,8 +8801,8 @@
     "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
     "sha256": "sha256-1NbWXs9pm1fY8IUZVjw6wJo05SXlWVbZ61kCMns/agc=",
     "site": "github.com",
-    "stars_count": 7503,
-    "updated_at": "2026-12-13T06:31:53Z",
+    "stars_count": 7507,
+    "updated_at": "2026-12-14T06:26:46Z",
     "url": "https://github.com/folke/which-key.nvim/archive/3aab2147e74890957785941f0c1ad87d0a44c15a.tar.gz"
   },
   {
@@ -9168,8 +9181,8 @@
     "rev": "ef18183b22377741e154cffb5b914516381d3870",
     "sha256": "sha256-3o4XKvRNcker7PKfnP15jRuJ+2bO29DJe9Trwn27HVo=",
     "site": "github.com",
-    "stars_count": 407,
-    "updated_at": "2026-12-10T14:35:58Z",
+    "stars_count": 406,
+    "updated_at": "2026-12-13T08:11:26Z",
     "url": "https://github.com/ggandor/flit.nvim/archive/ef18183b22377741e154cffb5b914516381d3870.tar.gz"
   },
   {
@@ -9197,7 +9210,7 @@
     "sha256": "sha256-wG/Yc2RAsgMD6vNosCpMCO+1sEM8R1X+fTMn1bJoj1M=",
     "site": "github.com",
     "stars_count": 5021,
-    "updated_at": "2026-12-11T22:47:08Z",
+    "updated_at": "2026-12-13T08:11:29Z",
     "url": "https://github.com/ggandor/leap.nvim/archive/30b3e83df77c3838c42153e978a53a62313caf49.tar.gz"
   },
   {
@@ -9350,8 +9363,8 @@
     "rev": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
     "sha256": "sha256-xM7NJ5EQnl1zE7/328dHY8pnW2fWLmaSCuF6tg+rzFw=",
     "site": "github.com",
-    "stars_count": 2427,
-    "updated_at": "2026-12-13T06:39:29Z",
+    "stars_count": 2428,
+    "updated_at": "2026-12-13T07:33:53Z",
     "url": "https://github.com/goolord/alpha-nvim/archive/764cb9e230ac64c22074085a89dfc2b59ef42ea0.tar.gz"
   },
   {
@@ -9383,31 +9396,33 @@
   },
   {
     "created_at": "2024-01-02T15:51:34Z",
-    "date": "2026-11-11",
+    "date": "2026-12-13",
     "description": "A Neovim plugin for changing keyword case.",
+    "last_commit_at": "2026-12-13T10:05:54Z",
     "license": "GPL-3.0",
     "owner": "gregorias",
     "repo": "coerce.nvim",
-    "rev": "8789988bdcdd6e675be320088b5e5e83b92ef819",
-    "sha256": "sha256-nbVO65F2j48aJvsV2eQJFBScOuluBFQTulwWjHnPZDY=",
+    "rev": "44ee7444fc53951a47e30f94df5bf0a326225477",
+    "sha256": "sha256-cqtCqZSKsyxmuDyLhKZ7i467HjLm2jwpo9pLm5JGu7o=",
     "site": "github.com",
-    "stars_count": 182,
-    "updated_at": "2026-11-28T15:41:08Z",
-    "url": "https://github.com/gregorias/coerce.nvim/archive/8789988bdcdd6e675be320088b5e5e83b92ef819.tar.gz"
+    "stars_count": 181,
+    "updated_at": "2026-12-13T08:11:32Z",
+    "url": "https://github.com/gregorias/coerce.nvim/archive/44ee7444fc53951a47e30f94df5bf0a326225477.tar.gz"
   },
   {
     "created_at": "2024-10-27T10:47:42Z",
-    "date": "2026-11-11",
+    "date": "2026-12-13",
     "description": "A Neovim plugin for readable concurrency with coroutines.",
+    "last_commit_at": "2026-12-13T09:42:23Z",
     "license": "GPL-3.0",
     "owner": "gregorias",
     "repo": "coop.nvim",
-    "rev": "ce1b286857412dc15cdac8e7e1637375fd5adddd",
-    "sha256": "sha256-9GZyDJu8bB9BoZuaxbanom1Mu1Llz6nEfhh5ckPKczQ=",
+    "rev": "8a7fcb4b76886fa82b8d36a017bd332b94da6b32",
+    "sha256": "sha256-r8VCEwYbFr2XXe9TjwGqy+Ru9XIeuz3ORfRyuoy4uwI=",
     "site": "github.com",
     "stars_count": 146,
     "updated_at": "2026-11-11T05:03:51Z",
-    "url": "https://github.com/gregorias/coop.nvim/archive/ce1b286857412dc15cdac8e7e1637375fd5adddd.tar.gz"
+    "url": "https://github.com/gregorias/coop.nvim/archive/8a7fcb4b76886fa82b8d36a017bd332b94da6b32.tar.gz"
   },
   {
     "created_at": "2025-06-18T08:05:17Z",
@@ -9419,8 +9434,8 @@
     "rev": "3a7e62c9048a318281328ad08d6269e50b884cd3",
     "sha256": "sha256-yZL/kHjoToga/gjAnXKuX0yujUM7trTrSLzoBkLwMJs=",
     "site": "github.com",
-    "stars_count": 504,
-    "updated_at": "2026-12-03T01:36:52Z",
+    "stars_count": 505,
+    "updated_at": "2026-12-13T07:39:55Z",
     "url": "https://github.com/gruvw/strudel.nvim/archive/3a7e62c9048a318281328ad08d6269e50b884cd3.tar.gz"
   },
   {
@@ -9490,8 +9505,8 @@
     "rev": "ea96645ac05410b9bd793f08f24bcfae12768b42",
     "sha256": "sha256-SuZvmXEKMAyjWde4JmnA09gVWe6r9yFNy+eA2bmyPeQ=",
     "site": "github.com",
-    "stars_count": 559,
-    "updated_at": "2026-12-05T00:55:47Z",
+    "stars_count": 558,
+    "updated_at": "2026-12-13T11:35:02Z",
     "url": "https://github.com/hackorum/VapourNvim/archive/ea96645ac05410b9bd793f08f24bcfae12768b42.tar.gz"
   },
   {
@@ -9565,20 +9580,6 @@
     "stars_count": 7,
     "updated_at": "2026-10-08T02:53:39Z",
     "url": "https://github.com/harukikuri/viteenv.nvim/archive/3fbbb06ab3191030dd6783c5b31c9c6cf6c56cee.tar.gz"
-  },
-  {
-    "created_at": "2025-05-01T07:02:02Z",
-    "date": "2025-05-11",
-    "description": "A simple popup display that provides breadcrumbs feature using LSP server",
-    "license": "Apache-2.0",
-    "owner": "hasansujon786",
-    "repo": "nvim-navbuddy",
-    "rev": "373d81c739dc558f13c51dcce79e4458a71d2b1a",
-    "sha256": "sha256-QqC7l8/ABSjjcy+cE7MPkvbqIOSuGMFMSBHg27JRveI=",
-    "site": "github.com",
-    "stars_count": 87,
-    "updated_at": "2026-11-23T07:16:12Z",
-    "url": "https://github.com/hasansujon786/nvim-navbuddy/archive/373d81c739dc558f13c51dcce79e4458a71d2b1a.tar.gz"
   },
   {
     "created_at": "2023-10-25T14:49:20Z",
@@ -9668,7 +9669,6 @@
     "created_at": "2026-11-18T16:30:22Z",
     "date": "2026-12-11",
     "description": "A Telescope locator in the style of Qt Creator's Locator",
-    "last_commit_at": "2026-12-11T14:19:31Z",
     "license": "MIT",
     "owner": "hebercosfer",
     "repo": "telescope-controlk.nvim",
@@ -9912,8 +9912,8 @@
     "rev": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
     "sha256": "sha256-TZs4n5lpApdqQO/IjRJiHqLgSeVxAQZTycFYMXayAGY=",
     "site": "github.com",
-    "stars_count": 9629,
-    "updated_at": "2026-12-13T06:19:27Z",
+    "stars_count": 9634,
+    "updated_at": "2026-12-14T06:14:00Z",
     "url": "https://github.com/hrsh7th/nvim-cmp/archive/fe29aba4117227a6df637bc41e4b4fb4e98864a0.tar.gz"
   },
   {
@@ -9975,17 +9975,18 @@
   },
   {
     "created_at": "2021-07-11T03:16:56Z",
-    "date": "2026-12-04",
+    "date": "2026-12-13",
     "description": "Improved fzf.vim written in lua",
+    "last_commit_at": "2026-12-13T14:09:28Z",
     "license": "MIT",
     "owner": "ibhagwan",
     "repo": "fzf-lua",
-    "rev": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf",
-    "sha256": "sha256-52+7EUVRQI/438xlady9YdaR3h8OEMtbNm+Af3tYsAA=",
+    "rev": "95fc5ce26f6be47d54817574589f91c3306dbbe2",
+    "sha256": "sha256-AotAENlCBUtPhVxM2y5sv7ofJXlPnvYCmNoA9pvvacs=",
     "site": "github.com",
-    "stars_count": 4515,
-    "updated_at": "2026-12-12T15:27:07Z",
-    "url": "https://github.com/ibhagwan/fzf-lua/archive/ab9617d6f61075aec53d648416d61aa9c0b1f8cf.tar.gz"
+    "stars_count": 4514,
+    "updated_at": "2026-12-14T01:27:22Z",
+    "url": "https://github.com/ibhagwan/fzf-lua/archive/95fc5ce26f6be47d54817574589f91c3306dbbe2.tar.gz"
   },
   {
     "created_at": "2022-11-18T17:19:32Z",
@@ -10359,8 +10360,8 @@
     "rev": "5c54a7e9de67e2f8f8c3ed60f872f4a34a3e65ff",
     "sha256": "sha256-1GJgztlzAyAH/VrHBJlSl2b1u/zi20J1VTMTAr9fPEY=",
     "site": "github.com",
-    "stars_count": 3986,
-    "updated_at": "2026-12-07T20:41:29Z",
+    "stars_count": 3987,
+    "updated_at": "2026-12-13T08:35:22Z",
     "url": "https://github.com/jackMort/ChatGPT.nvim/archive/5c54a7e9de67e2f8f8c3ed60f872f4a34a3e65ff.tar.gz"
   },
   {
@@ -10416,8 +10417,8 @@
     "rev": "c574bfc1f7e63dfea3e64b8453c9f7c660127238",
     "sha256": "sha256-dJbyvrsWKzieZCPnGDKMgufgX+wDFtBa9GV4YZ4oKIk=",
     "site": "github.com",
-    "stars_count": 1547,
-    "updated_at": "2026-12-10T08:59:54Z",
+    "stars_count": 1545,
+    "updated_at": "2026-12-14T01:28:04Z",
     "url": "https://github.com/jake-stewart/multicursor.nvim/archive/c574bfc1f7e63dfea3e64b8453c9f7c660127238.tar.gz"
   },
   {
@@ -10430,8 +10431,8 @@
     "rev": "272148c4bd1996380b9b540540758d57667e59c4",
     "sha256": "sha256-tRv1+6bzR2dvCu89sIcAHiaFsbEEPc0Z4UVxnn5PqmI=",
     "site": "github.com",
-    "stars_count": 833,
-    "updated_at": "2026-12-07T18:35:39Z",
+    "stars_count": 832,
+    "updated_at": "2026-12-13T19:28:21Z",
     "url": "https://github.com/jakewvincent/mkdnflow.nvim/archive/272148c4bd1996380b9b540540758d57667e59c4.tar.gz"
   },
   {
@@ -10543,8 +10544,8 @@
     "rev": "294b6d08143b3db8f9db7f606829270149e1a786",
     "sha256": "sha256-nzkLBknXvV6c4ye4VhxXpMQ8ft+wjz8qQZV4TeGGn/4=",
     "site": "github.com",
-    "stars_count": 1413,
-    "updated_at": "2026-12-02T19:28:35Z",
+    "stars_count": 1412,
+    "updated_at": "2026-12-13T19:28:19Z",
     "url": "https://github.com/jbyuki/instant.nvim/archive/294b6d08143b3db8f9db7f606829270149e1a786.tar.gz"
   },
   {
@@ -11023,17 +11024,17 @@
   },
   {
     "created_at": "2025-10-14T02:21:07Z",
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "description": "React-like renderer for Neovim",
-    "last_commit_at": "2026-12-12T22:02:52Z",
+    "last_commit_at": "2026-12-14T04:27:04Z",
     "owner": "jrop",
     "repo": "morph.nvim",
-    "rev": "a7872b036f70035086d53d3d54b38a1c56e12523",
-    "sha256": "sha256-CCG0w9bfPQKMS5aeZd4S1VgBoeONtCivoSemtpwJrOs=",
+    "rev": "cb564a92a167e7f552d642fd0cfe4c277b320646",
+    "sha256": "sha256-koRKtM638bhp+KPjb/lvY/UkhIWcatg+v+6MsGvBGe8=",
     "site": "github.com",
     "stars_count": 142,
     "updated_at": "2026-11-22T18:11:12Z",
-    "url": "https://github.com/jrop/morph.nvim/archive/a7872b036f70035086d53d3d54b38a1c56e12523.tar.gz"
+    "url": "https://github.com/jrop/morph.nvim/archive/cb564a92a167e7f552d642fd0cfe4c277b320646.tar.gz"
   },
   {
     "created_at": "2025-12-28T05:54:16Z",
@@ -11214,8 +11215,8 @@
     "rev": "bb67084d8a22ecfe12406c7e9e29b99db382cd6d",
     "sha256": "sha256-drjEht8BeItHyxkwop/A1Uvju/im1ues+GJKSCoF0+c=",
     "site": "github.com",
-    "stars_count": 263,
-    "updated_at": "2026-12-12T17:59:31Z",
+    "stars_count": 264,
+    "updated_at": "2026-12-13T07:54:15Z",
     "url": "https://github.com/justinmk/guh.nvim/archive/bb67084d8a22ecfe12406c7e9e29b99db382cd6d.tar.gz"
   },
   {
@@ -11354,8 +11355,8 @@
     "rev": "4e8b3683940a8377379ce9398e7f329e3560b42c",
     "sha256": "sha256-EMd332ugdBrIvRCqITi4WCvwdUnNrxg0rY/osTVu/kg=",
     "site": "github.com",
-    "stars_count": 2241,
-    "updated_at": "2026-12-13T05:26:14Z",
+    "stars_count": 2240,
+    "updated_at": "2026-12-13T22:57:32Z",
     "url": "https://github.com/kawre/leetcode.nvim/archive/4e8b3683940a8377379ce9398e7f329e3560b42c.tar.gz"
   },
   {
@@ -11382,8 +11383,8 @@
     "rev": "8557434b285217fd0e284da252638567cebb3240",
     "sha256": "sha256-v1GeCtoXT54eTQtT1J+9Q/7+/bSKgX4n50LuOpqybu8=",
     "site": "github.com",
-    "stars_count": 2395,
-    "updated_at": "2026-12-12T12:48:45Z",
+    "stars_count": 2394,
+    "updated_at": "2026-12-13T19:28:19Z",
     "url": "https://github.com/kdheepak/lazygit.nvim/archive/8557434b285217fd0e284da252638567cebb3240.tar.gz"
   },
   {
@@ -11707,8 +11708,8 @@
     "rev": "50092d60feb242602d7578398c6eb53b4a8ffe7b",
     "sha256": "sha256-xuffFU6uNyr1EOe5DbIp1fOac1JM1lsZIsY+yDmUlLs=",
     "site": "github.com",
-    "stars_count": 572,
-    "updated_at": "2026-12-09T05:10:27Z",
+    "stars_count": 573,
+    "updated_at": "2026-12-13T07:44:29Z",
     "url": "https://github.com/kkharji/sqlite.lua/archive/50092d60feb242602d7578398c6eb53b4a8ffe7b.tar.gz"
   },
   {
@@ -11749,8 +11750,8 @@
     "rev": "dda517694889a5d238d7aa407403984da9f80cc0",
     "sha256": "sha256-c49RrosdIKtc+EPJD2ZiXZd1Q0jJeIUdUYUgypU5IAU=",
     "site": "github.com",
-    "stars_count": 1326,
-    "updated_at": "2026-12-07T03:01:24Z",
+    "stars_count": 1327,
+    "updated_at": "2026-12-13T18:08:52Z",
     "url": "https://github.com/kndndrj/nvim-dbee/archive/dda517694889a5d238d7aa407403984da9f80cc0.tar.gz"
   },
   {
@@ -11889,8 +11890,8 @@
     "rev": "bc135c1fac516c051314120881f7a80999e156eb",
     "sha256": "sha256-vCQc++d/EQeRibIWXbdd4CuCDWFzV0a2w73myz1ULIs=",
     "site": "github.com",
-    "stars_count": 16,
-    "updated_at": "2026-12-03T05:17:12Z",
+    "stars_count": 17,
+    "updated_at": "2026-12-13T16:37:56Z",
     "url": "https://github.com/kryptamine/gruber-darker-renaissance/archive/bc135c1fac516c051314120881f7a80999e156eb.tar.gz"
   },
   {
@@ -11949,8 +11950,8 @@
     "rev": "3e8bb12af559a523c307c648bf5e2f79a4326022",
     "sha256": "sha256-ZRjhjMNntI9fU0QvlKslSCI2eE92k6Ux4s613iZ+PI0=",
     "site": "github.com",
-    "stars_count": 179,
-    "updated_at": "2026-12-08T03:24:37Z",
+    "stars_count": 180,
+    "updated_at": "2026-12-13T18:34:47Z",
     "url": "https://github.com/laktak/tome/archive/3e8bb12af559a523c307c648bf5e2f79a4326022.tar.gz"
   },
   {
@@ -12146,8 +12147,8 @@
     "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
     "sha256": "sha256-wIgCydZ4rGbHM90XJWKICzHkKnVALmq26gQBkRcQkek=",
     "site": "github.com",
-    "stars_count": 7388,
-    "updated_at": "2026-12-13T06:38:19Z",
+    "stars_count": 7394,
+    "updated_at": "2026-12-14T06:42:21Z",
     "url": "https://github.com/lewis6991/gitsigns.nvim/archive/18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48.tar.gz"
   },
   {
@@ -12160,8 +12161,8 @@
     "rev": "e681c23738326ee9e00e35d5b4a7c173f0240157",
     "sha256": "sha256-DyvgMKZADj+vqDZxjy5w2SwIdy0rNtarhXOqQZzVtlw=",
     "site": "github.com",
-    "stars_count": 345,
-    "updated_at": "2026-12-13T05:50:12Z",
+    "stars_count": 344,
+    "updated_at": "2026-12-13T08:09:48Z",
     "url": "https://github.com/lewis6991/pckr.nvim/archive/e681c23738326ee9e00e35d5b4a7c173f0240157.tar.gz"
   },
   {
@@ -12174,8 +12175,8 @@
     "rev": "fc48d8b7644a9636922690287568ef998eacad93",
     "sha256": "sha256-gMW1Os8tBRmidU9iE/CSusYjTzRwJpnyRgtN7eQ7adI=",
     "site": "github.com",
-    "stars_count": 754,
-    "updated_at": "2026-12-13T02:41:13Z",
+    "stars_count": 753,
+    "updated_at": "2026-12-13T08:09:51Z",
     "url": "https://github.com/lewis6991/satellite.nvim/archive/fc48d8b7644a9636922690287568ef998eacad93.tar.gz"
   },
   {
@@ -12292,18 +12293,19 @@
   },
   {
     "created_at": "2023-01-09T23:45:38Z",
-    "date": "2026-12-10",
+    "date": "2026-12-13",
     "description": "Lin Rongbin's Neovim Distribution",
     "homepage": "https://linrongbin16.github.io/lin.nvim/",
+    "last_commit_at": "2026-12-13T14:05:19Z",
     "license": "MIT",
     "owner": "linrongbin16",
     "repo": "lin.nvim",
-    "rev": "99519fac0fcd97f6745bd32476fd6772cd6bb1c7",
-    "sha256": "sha256-h0a2lXpHnF8FPssJSWYWeNg0q50M5LFWayU0HL2RqH0=",
+    "rev": "37d4557235de68fc08bd8b654d6fbf4a6a2c7be0",
+    "sha256": "sha256-krY9Akrs8EGKk7P8lVmd3k1z/5daBMgTNVTHC5Q01Vs=",
     "site": "github.com",
     "stars_count": 93,
     "updated_at": "2026-10-31T23:55:01Z",
-    "url": "https://github.com/linrongbin16/lin.nvim/archive/99519fac0fcd97f6745bd32476fd6772cd6bb1c7.tar.gz"
+    "url": "https://github.com/linrongbin16/lin.nvim/archive/37d4557235de68fc08bd8b654d6fbf4a6a2c7be0.tar.gz"
   },
   {
     "created_at": "2023-01-31T00:58:42Z",
@@ -12400,8 +12402,8 @@
     "rev": "6857f10272c3cfe930cece2afa2406e1385bfef8",
     "sha256": "sha256-EJFJnMQzHj7IEXbU538UDm5Nuye5+tpqzXypZeAFzmI=",
     "site": "github.com",
-    "stars_count": 192,
-    "updated_at": "2026-10-14T17:15:20Z",
+    "stars_count": 191,
+    "updated_at": "2026-12-13T19:49:30Z",
     "url": "https://github.com/lukas-reineke/cmp-under-comparator/archive/6857f10272c3cfe930cece2afa2406e1385bfef8.tar.gz"
   },
   {
@@ -12414,15 +12416,14 @@
     "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
     "sha256": "sha256-Uj4+I/FSkph3hJWeqHiOuRjWH+bbmegghBmumy7oLi8=",
     "site": "github.com",
-    "stars_count": 5021,
-    "updated_at": "2026-12-12T12:55:41Z",
+    "stars_count": 5023,
+    "updated_at": "2026-12-14T03:19:38Z",
     "url": "https://github.com/lukas-reineke/indent-blankline.nvim/archive/241f445e6b6e71880a5c535d450e36d9e85c9f61.tar.gz"
   },
   {
     "created_at": "2023-01-13T10:30:53Z",
     "date": "2026-12-12",
     "description": "GitHub workflow for automatically generating Luarocks releases from tags and running busted tests",
-    "last_commit_at": "2026-12-12T21:00:03Z",
     "license": "AGPL-3.0",
     "owner": "lumen-oss",
     "repo": "luarocks-tag-release",
@@ -12435,17 +12436,18 @@
   },
   {
     "created_at": "2024-01-05T13:38:49Z",
-    "date": "2026-12-06",
+    "date": "2026-12-14",
     "description": "🦥 A dead simple lazy-loading Lua library for Neovim plugins.",
+    "last_commit_at": "2026-12-14T01:02:07Z",
     "license": "GPL-2.0",
     "owner": "lumen-oss",
     "repo": "lz.n",
-    "rev": "6b91a64fa5ea67a2f13b5123a0b8871b8ea7f284",
-    "sha256": "sha256-14Vlw97YoHmBALSLHKesmZAFdo2VTJmyetmpCgwwWfE=",
+    "rev": "21f53dc92baea7875cc4b6dd4e63a265e38b47d4",
+    "sha256": "sha256-J2aLyxBNzcbQUlp+QiL97K4spyRyo4TTaAr+50UuKvI=",
     "site": "github.com",
-    "stars_count": 306,
-    "updated_at": "2026-12-10T16:48:04Z",
-    "url": "https://github.com/lumen-oss/lz.n/archive/6b91a64fa5ea67a2f13b5123a0b8871b8ea7f284.tar.gz"
+    "stars_count": 304,
+    "updated_at": "2026-12-14T01:34:57Z",
+    "url": "https://github.com/lumen-oss/lz.n/archive/21f53dc92baea7875cc4b6dd4e63a265e38b47d4.tar.gz"
   },
   {
     "created_at": "2023-07-05T11:24:40Z",
@@ -12457,8 +12459,8 @@
     "rev": "574edf33d3b5069894c4cd5138040c128cba6dda",
     "sha256": "sha256-SmOseoLmwupNvM25SmepVIy7YtIvxPB/5hYM5JYpyb0=",
     "site": "github.com",
-    "stars_count": 1074,
-    "updated_at": "2026-12-09T13:04:47Z",
+    "stars_count": 1075,
+    "updated_at": "2026-12-13T07:23:24Z",
     "url": "https://github.com/lumen-oss/rocks.nvim/archive/574edf33d3b5069894c4cd5138040c128cba6dda.tar.gz"
   },
   {
@@ -12532,18 +12534,18 @@
   },
   {
     "created_at": "2021-12-11T08:13:56Z",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "description": "A Nix flake providing the Awesome Neovim plugins",
-    "last_commit_at": "2026-12-12T09:01:55Z",
+    "last_commit_at": "2026-12-13T07:08:24Z",
     "license": "BSD-3-Clause",
     "owner": "m15a",
     "repo": "flake-awesome-neovim-plugins",
-    "rev": "6d5320fa2028903d01bdd69eb98691508b7cb8eb",
-    "sha256": "sha256-hqRI4BhAsejWczPIv7+mr9AABUpjIdBgWrGqYgV+FrM=",
+    "rev": "58d9f9f15d09558f19271de25eec6e67e765adfd",
+    "sha256": "sha256-SLyEIM4OH0B8xxi1rnLImniHhoemtYzXup8vEpSj3pU=",
     "site": "github.com",
     "stars_count": 66,
     "updated_at": "2026-12-11T13:00:24Z",
-    "url": "https://github.com/m15a/flake-awesome-neovim-plugins/archive/6d5320fa2028903d01bdd69eb98691508b7cb8eb.tar.gz"
+    "url": "https://github.com/m15a/flake-awesome-neovim-plugins/archive/58d9f9f15d09558f19271de25eec6e67e765adfd.tar.gz"
   },
   {
     "created_at": "2022-02-07T08:58:16Z",
@@ -12569,8 +12571,8 @@
     "rev": "721a75b9a0c2eb1fb811d34507708ee315cb04eb",
     "sha256": "sha256-4DcI2o03ZMA4/Eys4xHWLsk8V4AtxMPolMDiITBlD8s=",
     "site": "github.com",
-    "stars_count": 3907,
-    "updated_at": "2026-12-12T23:05:47Z",
+    "stars_count": 3910,
+    "updated_at": "2026-12-13T21:20:33Z",
     "url": "https://github.com/m4xshen/hardtime.nvim/archive/721a75b9a0c2eb1fb811d34507708ee315cb04eb.tar.gz"
   },
   {
@@ -12777,8 +12779,8 @@
     "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
     "sha256": "sha256-+QOkybd7rshe0Af0yaMdhL0JcJupC5kRAT9nizWJ12Q=",
     "site": "github.com",
-    "stars_count": 10686,
-    "updated_at": "2026-12-13T06:47:51Z",
+    "stars_count": 10692,
+    "updated_at": "2026-12-14T06:32:39Z",
     "url": "https://github.com/mason-org/mason.nvim/archive/2a6940af80375532e5e9e7c1f2fc6319a1b7a69d.tar.gz"
   },
   {
@@ -12903,8 +12905,8 @@
     "rev": "3f4bc0b326606264ff75967f59091b5ddada0554",
     "sha256": "sha256-8kBtxEYqp1ZPjQc0zD87Imi/Uw431m6Xs1fWmN1BYg8=",
     "site": "github.com",
-    "stars_count": 799,
-    "updated_at": "2026-11-28T15:41:17Z",
+    "stars_count": 798,
+    "updated_at": "2026-12-13T08:10:01Z",
     "url": "https://github.com/max397574/better-escape.nvim/archive/3f4bc0b326606264ff75967f59091b5ddada0554.tar.gz"
   },
   {
@@ -12931,8 +12933,8 @@
     "rev": "bd835f4fd95dbb30cb4607a8d7a090216fb6d035",
     "sha256": "sha256-PdT2vYxqBQneW10wrpIv2u/quVOhwiwHTbXA7wIIi7A=",
     "site": "github.com",
-    "stars_count": 502,
-    "updated_at": "2026-12-05T07:14:09Z",
+    "stars_count": 501,
+    "updated_at": "2026-12-13T19:48:40Z",
     "url": "https://github.com/max397574/startup.nvim/archive/bd835f4fd95dbb30cb4607a8d7a090216fb6d035.tar.gz"
   },
   {
@@ -12975,8 +12977,8 @@
     "rev": "d1f8889dd09ca9b07bc3b7af7cd5d1bfb5a7ea71",
     "sha256": "sha256-ZyuZXnTrblhKB9B4vF3vnQ2V9t9rCk7A8rvEK/jkN3o=",
     "site": "github.com",
-    "stars_count": 484,
-    "updated_at": "2026-12-07T08:37:57Z",
+    "stars_count": 485,
+    "updated_at": "2026-12-13T11:55:56Z",
     "url": "https://github.com/mcauley-penney/visual-whitespace.nvim/archive/d1f8889dd09ca9b07bc3b7af7cd5d1bfb5a7ea71.tar.gz"
   },
   {
@@ -13063,8 +13065,8 @@
     "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
     "sha256": "sha256-JR3+mB+SG0opzbX+J+iX0+ZSnSKKmf7NFIw9bs/t10U=",
     "site": "github.com",
-    "stars_count": 7338,
-    "updated_at": "2026-12-13T05:53:23Z",
+    "stars_count": 7339,
+    "updated_at": "2026-12-13T19:28:19Z",
     "url": "https://github.com/mfussenegger/nvim-dap/archive/844fb68fb8716fb85e68e133668f4f195ac7aa5f.tar.gz"
   },
   {
@@ -13078,24 +13080,25 @@
     "rev": "6e9d953f0b82bccdb834cfde0e893f3119c22592",
     "sha256": "sha256-I+7rQjJAyHllIWdZ4N7Ew6oQ1zZsNWBvBIGnPEyISB8=",
     "site": "github.com",
-    "stars_count": 1499,
-    "updated_at": "2026-12-07T20:47:57Z",
+    "stars_count": 1500,
+    "updated_at": "2026-12-13T12:28:28Z",
     "url": "https://github.com/mfussenegger/nvim-jdtls/archive/6e9d953f0b82bccdb834cfde0e893f3119c22592.tar.gz"
   },
   {
     "created_at": "2021-02-14T11:18:45Z",
-    "date": "2026-11-19",
+    "date": "2026-12-13",
     "description": "Mirror of: https://codeberg.org/mfussenegger/nvim-lint An asynchronous linter plugin for Neovim complementary to the built-in Language Server Protocol support.",
     "homepage": "https://codeberg.org/mfussenegger/nvim-lint",
+    "last_commit_at": "2026-12-13T09:30:15Z",
     "license": "GPL-3.0",
     "owner": "mfussenegger",
     "repo": "nvim-lint",
-    "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
-    "sha256": "sha256-pLh6B3PrRsCc3aym9m34QNU9XNj5uJg8RlEdQdbfLx4=",
+    "rev": "232133d6aac0863e839abd81260c37da4c03f051",
+    "sha256": "sha256-wIxQGaC8WrEJuWVlIfgKDfOHJp/C73/UHEF81t41tXw=",
     "site": "github.com",
     "stars_count": 2793,
     "updated_at": "2026-12-11T10:20:28Z",
-    "url": "https://github.com/mfussenegger/nvim-lint/archive/6bf29b9dbdad60b38b489b23309c22ba6d4c915a.tar.gz"
+    "url": "https://github.com/mfussenegger/nvim-lint/archive/232133d6aac0863e839abd81260c37da4c03f051.tar.gz"
   },
   {
     "created_at": "2021-06-13T10:53:53Z",
@@ -13162,8 +13165,8 @@
     "rev": "647995168a0682b359dfbf49bd3b0e8b9f2026dc",
     "sha256": "sha256-+TQ+7bVAwo13o052/9vqtAxMlzaHNDW3pYfMwjUPej8=",
     "site": "github.com",
-    "stars_count": 1718,
-    "updated_at": "2026-12-04T20:58:31Z",
+    "stars_count": 1717,
+    "updated_at": "2026-12-13T08:11:39Z",
     "url": "https://github.com/michaelb/sniprun/archive/647995168a0682b359dfbf49bd3b0e8b9f2026dc.tar.gz"
   },
   {
@@ -13196,32 +13199,33 @@
   },
   {
     "created_at": "2024-11-03T09:32:37Z",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "description": "Ripgrep/gitgrep source for the blink.cmp Neovim completion plugin",
-    "last_commit_at": "2026-12-13T02:40:23Z",
+    "last_commit_at": "2026-12-14T00:41:16Z",
     "license": "MIT",
     "owner": "mikavilpas",
     "repo": "blink-ripgrep.nvim",
-    "rev": "133c164e2da96e7a777af1e79dd6cedc48f2c6a9",
-    "sha256": "sha256-xCxpWMp8QifVScebOJCbwt6lKizqfqsGy/Jbo8IM0jE=",
+    "rev": "86f4ab72491ccc6ce716ea2789f0c80d2631c7ed",
+    "sha256": "sha256-jrS8Na6WDqHuQOYPPMdiaL7sKYBzh2jJDIeHJrKPQBc=",
     "site": "github.com",
-    "stars_count": 129,
-    "updated_at": "2026-12-11T06:08:20Z",
-    "url": "https://github.com/mikavilpas/blink-ripgrep.nvim/archive/133c164e2da96e7a777af1e79dd6cedc48f2c6a9.tar.gz"
+    "stars_count": 128,
+    "updated_at": "2026-12-13T08:11:43Z",
+    "url": "https://github.com/mikavilpas/blink-ripgrep.nvim/archive/86f4ab72491ccc6ce716ea2789f0c80d2631c7ed.tar.gz"
   },
   {
     "created_at": "2024-02-25T13:33:19Z",
-    "date": "2026-12-08",
+    "date": "2026-12-13",
     "description": "A Neovim Plugin for the yazi terminal file manager",
+    "last_commit_at": "2026-12-13T12:14:15Z",
     "license": "MIT",
     "owner": "mikavilpas",
     "repo": "yazi.nvim",
-    "rev": "a669e3fd2207483fcd7ded4431a5b1efa8eb55ba",
-    "sha256": "sha256-FN3K+7NWfMn4yKfD8sxben1dxnmjLSB6VC7pZQs+uLY=",
+    "rev": "86a4b3624796e962552bbb4ff0a25c0c5fd83d7a",
+    "sha256": "sha256-EPoIF6oHsOEHNZNczbCxEX4KeAhyNxxVVpohj9EC6qg=",
     "site": "github.com",
     "stars_count": 1911,
     "updated_at": "2026-12-12T22:12:44Z",
-    "url": "https://github.com/mikavilpas/yazi.nvim/archive/a669e3fd2207483fcd7ded4431a5b1efa8eb55ba.tar.gz"
+    "url": "https://github.com/mikavilpas/yazi.nvim/archive/86a4b3624796e962552bbb4ff0a25c0c5fd83d7a.tar.gz"
   },
   {
     "created_at": "2024-04-08T14:28:41Z",
@@ -13261,8 +13265,8 @@
     "rev": "cf9364bf6ad6168d21227d15ca2d6dd578895eec",
     "sha256": "sha256-pje0WWRARHhUdlO2O7AWlu7zdrGIn00fZ2g+cKy8G84=",
     "site": "github.com",
-    "stars_count": 1479,
-    "updated_at": "2026-12-13T07:00:39Z",
+    "stars_count": 1481,
+    "updated_at": "2026-12-13T13:24:41Z",
     "url": "https://github.com/milanglacier/minuet-ai.nvim/archive/cf9364bf6ad6168d21227d15ca2d6dd578895eec.tar.gz"
   },
   {
@@ -13346,8 +13350,8 @@
     "rev": "fccc5c7a2a10ad04da83d0263d50dde7f6da2430",
     "sha256": "sha256-S8lSojqBhUaJ6SVjcbcIHkKFKeL67LkqgtvoOyHLd4s=",
     "site": "github.com",
-    "stars_count": 924,
-    "updated_at": "2026-12-06T22:46:15Z",
+    "stars_count": 921,
+    "updated_at": "2026-12-13T20:22:50Z",
     "url": "https://github.com/mistricky/codesnap.nvim/archive/fccc5c7a2a10ad04da83d0263d50dde7f6da2430.tar.gz"
   },
   {
@@ -13517,8 +13521,8 @@
     "rev": "f2634758455cfa52a8acea6f142dcd6271a1bf57",
     "sha256": "sha256-BG2Gmxj9BrrA7LSKKgcl+T5EoqE81uPzGQAxi2mE8og=",
     "site": "github.com",
-    "stars_count": 1117,
-    "updated_at": "2026-12-07T01:25:14Z",
+    "stars_count": 1116,
+    "updated_at": "2026-12-13T15:18:38Z",
     "url": "https://github.com/monaqa/dial.nvim/archive/f2634758455cfa52a8acea6f142dcd6271a1bf57.tar.gz"
   },
   {
@@ -13554,7 +13558,6 @@
     "date": "2026-12-12",
     "description": "Watches how you edit and shows shorter Vim motions in Neovim and VS Code (vscode-neovim & VSCodeVim)",
     "homepage": "https://marketplace.visualstudio.com/items?itemName=monroedean.vimcoach",
-    "last_commit_at": "2026-12-12T21:16:23Z",
     "license": "MIT",
     "owner": "monroedean",
     "repo": "vimcoach",
@@ -13708,32 +13711,33 @@
   },
   {
     "created_at": "2021-05-11T06:39:38Z",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "description": "🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim",
-    "last_commit_at": "2026-12-13T00:30:51Z",
+    "last_commit_at": "2026-12-14T00:32:29Z",
     "license": "GPL-2.0",
     "owner": "mrcjkb",
     "repo": "rustaceanvim",
-    "rev": "65b39f6fbee500cd662845e0828af64e51a88b26",
-    "sha256": "sha256-ScoZ0WzFNvC+Igw2IPCuHE3YjNWVYBIy/8M7l+JauMc=",
+    "rev": "34343f34d33f84bde42be24415f43f872a2b371b",
+    "sha256": "sha256-wTw88r36qS4mk9zWfDWqg8Q3KPvzESfWne2vjE/hDmM=",
     "site": "github.com",
-    "stars_count": 3193,
-    "updated_at": "2026-12-11T18:36:28Z",
-    "url": "https://github.com/mrcjkb/rustaceanvim/archive/65b39f6fbee500cd662845e0828af64e51a88b26.tar.gz"
+    "stars_count": 3195,
+    "updated_at": "2026-12-14T06:42:40Z",
+    "url": "https://github.com/mrcjkb/rustaceanvim/archive/34343f34d33f84bde42be24415f43f872a2b371b.tar.gz"
   },
   {
     "created_at": "2025-10-02T02:51:08Z",
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "description": "⚙️ Load project-local settings (like .vscode/settings.json) into Neovim 0.11+ native LSP settings easily.",
+    "last_commit_at": "2026-12-13T14:03:59Z",
     "license": "Apache-2.0",
     "owner": "mrjones2014",
     "repo": "codesettings.nvim",
-    "rev": "a158c00787a585b67f8129c3475aad895fdd5cc5",
-    "sha256": "sha256-zXQKobNAXodgnTMJFLE4g8kZu6nW0GXpphbHFVrNxfg=",
+    "rev": "d1d74826216d7111f50063e0ba9f19538d8f89a8",
+    "sha256": "sha256-TUF5UWhYveWUDPNTKRmkWcBbC31z6ykzWUGJMBPeWM4=",
     "site": "github.com",
     "stars_count": 92,
     "updated_at": "2026-12-10T21:20:58Z",
-    "url": "https://github.com/mrjones2014/codesettings.nvim/archive/a158c00787a585b67f8129c3475aad895fdd5cc5.tar.gz"
+    "url": "https://github.com/mrjones2014/codesettings.nvim/archive/d1d74826216d7111f50063e0ba9f19538d8f89a8.tar.gz"
   },
   {
     "archived": true,
@@ -13803,8 +13807,8 @@
     "rev": "0a2e1a21c95cd4512190a2cb7d692749e8e115a8",
     "sha256": "sha256-ilm/DmESx+vl/yySLhHs9sHd827bOIkZRdjxmNxbaBg=",
     "site": "github.com",
-    "stars_count": 1688,
-    "updated_at": "2026-12-03T17:18:14Z",
+    "stars_count": 1687,
+    "updated_at": "2026-12-13T19:51:21Z",
     "url": "https://github.com/ms-jpq/chadtree/archive/0a2e1a21c95cd4512190a2cb7d692749e8e115a8.tar.gz"
   },
   {
@@ -13893,18 +13897,19 @@
   },
   {
     "created_at": "2021-05-09T18:43:01Z",
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "description": "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).",
     "homepage": "https://navarasu.com/onedark/",
+    "last_commit_at": "2026-12-13T10:24:31Z",
     "license": "MIT",
     "owner": "navarasu",
     "repo": "onedark.nvim",
-    "rev": "e13e96429419e10592b8b2d5fd47cde8321d0514",
-    "sha256": "sha256-Z+CFctTGGak8Z33jd+5WpRhuA1vosFVC2jGNTFAfpG8=",
+    "rev": "d2f3498662c69e5853a0a628160a979eba0b3d56",
+    "sha256": "sha256-zuH0q7efgFDlU5AhZzw+LT4f5y3f9pIBvmOePPrQnXA=",
     "site": "github.com",
-    "stars_count": 2025,
-    "updated_at": "2026-12-13T06:12:10Z",
-    "url": "https://github.com/navarasu/onedark.nvim/archive/e13e96429419e10592b8b2d5fd47cde8321d0514.tar.gz"
+    "stars_count": 2024,
+    "updated_at": "2026-12-13T21:04:29Z",
+    "url": "https://github.com/navarasu/onedark.nvim/archive/d2f3498662c69e5853a0a628160a979eba0b3d56.tar.gz"
   },
   {
     "created_at": "2026-10-17T08:24:51Z",
@@ -14053,17 +14058,18 @@
   },
   {
     "created_at": "2019-11-13T17:12:28Z",
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "description": "Quickstart configs for Nvim LSP",
+    "last_commit_at": "2026-12-13T13:43:21Z",
     "license": "Apache-2.0",
     "owner": "neovim",
     "repo": "nvim-lspconfig",
-    "rev": "679e0746bcc04d523235fe5c3af5a11bd5edf75d",
-    "sha256": "sha256-0Iwb/J4KwPvFuCVq2Be3PocC0VL0zOAn7EfdhGMTzl0=",
+    "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
+    "sha256": "sha256-mKd/nXZBKQJ+8Jpv6chCUmOAqypo2ujQp1pGK19pQzw=",
     "site": "github.com",
-    "stars_count": 14028,
-    "updated_at": "2026-12-13T05:53:12Z",
-    "url": "https://github.com/neovim/nvim-lspconfig/archive/679e0746bcc04d523235fe5c3af5a11bd5edf75d.tar.gz"
+    "stars_count": 14026,
+    "updated_at": "2026-12-14T07:01:13Z",
+    "url": "https://github.com/neovim/nvim-lspconfig/archive/6b6f65de414c5e5962ce4f68e2a73bb4affcf334.tar.gz"
   },
   {
     "created_at": "2026-01-19T18:59:41Z",
@@ -14201,8 +14207,8 @@
     "rev": "4851ae503585dc5142ad66a98e8952a74e1f7b3a",
     "sha256": "sha256-PA2RjyubzvKIjjmLfEvD5Y69x1BMU2fgVQSv51sBYrk=",
     "site": "github.com",
-    "stars_count": 3941,
-    "updated_at": "2026-12-12T06:22:14Z",
+    "stars_count": 3942,
+    "updated_at": "2026-12-13T20:14:30Z",
     "url": "https://github.com/nickjvandyke/opencode.nvim/archive/4851ae503585dc5142ad66a98e8952a74e1f7b3a.tar.gz"
   },
   {
@@ -14565,8 +14571,8 @@
     "rev": "2824589e73d8e4622c4732223e0a7b8e762a559e",
     "sha256": "sha256-M2lFLoC4mkyjW8nhKcKFbi/ru8HH/QrRSfmPqOjkGI8=",
     "site": "github.com",
-    "stars_count": 21,
-    "updated_at": "2026-11-16T09:45:35Z",
+    "stars_count": 20,
+    "updated_at": "2026-12-13T10:25:28Z",
     "url": "https://github.com/noir4y/comment-translate.nvim/archive/2824589e73d8e4622c4732223e0a7b8e762a559e.tar.gz"
   },
   {
@@ -14707,7 +14713,7 @@
     "sha256": "sha256-AEIyPh6LuHsi0RzeU/zffiDGDK+c/whKw+5Bfmv3dLI=",
     "site": "github.com",
     "stars_count": 4656,
-    "updated_at": "2026-12-11T16:19:04Z",
+    "updated_at": "2026-12-13T10:25:51Z",
     "url": "https://github.com/numToStr/Comment.nvim/archive/e30b7f2008e52442154b66f7c519bfd2f1e32acb.tar.gz"
   },
   {
@@ -14720,8 +14726,8 @@
     "rev": "d1320892cc2ebab472935242d9d992a2c9570180",
     "sha256": "sha256-O5JrUIBeRNFZZ9Im2F99zFttAJGR9VeeH0TPrnigxX4=",
     "site": "github.com",
-    "stars_count": 805,
-    "updated_at": "2026-11-28T03:42:45Z",
+    "stars_count": 806,
+    "updated_at": "2026-12-13T14:03:03Z",
     "url": "https://github.com/numToStr/FTerm.nvim/archive/d1320892cc2ebab472935242d9d992a2c9570180.tar.gz"
   },
   {
@@ -14776,8 +14782,8 @@
     "rev": "db5536b4cb3da153084e50016596fd0e3a319aae",
     "sha256": "sha256-r1lsNzk8+Marfg6C/aDTFIlHygOsZtahi6aCy30UrSI=",
     "site": "github.com",
-    "stars_count": 1736,
-    "updated_at": "2026-12-11T02:23:18Z",
+    "stars_count": 1737,
+    "updated_at": "2026-12-13T22:51:34Z",
     "url": "https://github.com/nvim-java/nvim-java/archive/db5536b4cb3da153084e50016596fd0e3a319aae.tar.gz"
   },
   {
@@ -14790,8 +14796,8 @@
     "rev": "4f379a430c3c7635dffd1f31ace88b34685bf973",
     "sha256": "sha256-PVlR/ZrWKKFPoja/DPykCGaM0g1CG3KCk6eAeb+pPOI=",
     "site": "github.com",
-    "stars_count": 31744,
-    "updated_at": "2026-12-13T05:53:14Z",
+    "stars_count": 31741,
+    "updated_at": "2026-12-14T02:40:25Z",
     "url": "https://github.com/nvim-lua/kickstart.nvim/archive/4f379a430c3c7635dffd1f31ace88b34685bf973.tar.gz"
   },
   {
@@ -14804,8 +14810,8 @@
     "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
     "sha256": "sha256-2edWJBe0n0ycC/b37esdeYZl2Wfb+q1Ci4k8KPNkeLo=",
     "site": "github.com",
-    "stars_count": 3670,
-    "updated_at": "2026-12-12T22:11:02Z",
+    "stars_count": 3678,
+    "updated_at": "2026-12-14T06:41:52Z",
     "url": "https://github.com/nvim-lua/plenary.nvim/archive/74b06c6c75e4eeb3108ec01852001636d85a932b.tar.gz"
   },
   {
@@ -14818,8 +14824,8 @@
     "rev": "221ce6b2d999187044529f49da6554a92f740a96",
     "sha256": "sha256-C7eumvfBbOVikvD7OPV9+91IoHGl8I4L/4vta5sCAGs=",
     "site": "github.com",
-    "stars_count": 8213,
-    "updated_at": "2026-12-12T18:03:22Z",
+    "stars_count": 8214,
+    "updated_at": "2026-12-13T07:44:33Z",
     "url": "https://github.com/nvim-lualine/lualine.nvim/archive/221ce6b2d999187044529f49da6554a92f740a96.tar.gz"
   },
   {
@@ -14827,7 +14833,6 @@
     "date": "2026-12-12",
     "description": "Neovim config generator based on MINI",
     "homepage": "https://nvim-mini.org/MiniMax",
-    "last_commit_at": "2026-12-12T10:19:59Z",
     "license": "MIT",
     "owner": "nvim-mini",
     "repo": "MiniMax",
@@ -14849,8 +14854,8 @@
     "rev": "074335cd1d1877d67b4458c3b6a149bb606bfe75",
     "sha256": "sha256-coIvGtx2rycylqfeiNLU6BizI9eYyBPefmbp3sPglTU=",
     "site": "github.com",
-    "stars_count": 9707,
-    "updated_at": "2026-12-13T01:46:32Z",
+    "stars_count": 9708,
+    "updated_at": "2026-12-13T19:28:21Z",
     "url": "https://github.com/nvim-mini/mini.nvim/archive/074335cd1d1877d67b4458c3b6a149bb606bfe75.tar.gz"
   },
   {
@@ -14863,8 +14868,8 @@
     "rev": "760d9701953ad2b0277fe9776ba99bb011ecac2b",
     "sha256": "sha256-CjqB5/UCQSP0mHxKESKcOc9yRjepoQjgS+YNW9PtNds=",
     "site": "github.com",
-    "stars_count": 5675,
-    "updated_at": "2026-12-13T02:43:33Z",
+    "stars_count": 5674,
+    "updated_at": "2026-12-13T19:48:44Z",
     "url": "https://github.com/nvim-neo-tree/neo-tree.nvim/archive/760d9701953ad2b0277fe9776ba99bb011ecac2b.tar.gz"
   },
   {
@@ -14877,8 +14882,8 @@
     "rev": "6fda795b0108c92840fd32db6d5dd54e7f997fa8",
     "sha256": "sha256-uBblA8a6JxNEaJFsq+Z0HIbH03kFIDvIgWcOg0HoGhU=",
     "site": "github.com",
-    "stars_count": 7520,
-    "updated_at": "2026-12-12T18:30:30Z",
+    "stars_count": 7518,
+    "updated_at": "2026-12-13T19:28:20Z",
     "url": "https://github.com/nvim-neorg/neorg/archive/6fda795b0108c92840fd32db6d5dd54e7f997fa8.tar.gz"
   },
   {
@@ -14891,8 +14896,8 @@
     "rev": "27bf921498043f7ecd821d6db68d05de244bbd02",
     "sha256": "sha256-yUs+5HRdsIi2eXvUxykULr7WVH6oJtkmU2pKyyOIK8s=",
     "site": "github.com",
-    "stars_count": 3124,
-    "updated_at": "2026-12-13T05:50:24Z",
+    "stars_count": 3123,
+    "updated_at": "2026-12-13T20:05:43Z",
     "url": "https://github.com/nvim-neotest/neotest/archive/27bf921498043f7ecd821d6db68d05de244bbd02.tar.gz"
   },
   {
@@ -14919,8 +14924,8 @@
     "rev": "65eed3046dd599f20392bc8b1ec87e98f2eb492c",
     "sha256": "sha256-nV0zJCybVYxuwlsADVcanh/znvc42+0wmAqGBQnYoVo=",
     "site": "github.com",
-    "stars_count": 3957,
-    "updated_at": "2026-12-12T07:59:40Z",
+    "stars_count": 3956,
+    "updated_at": "2026-12-13T09:21:56Z",
     "url": "https://github.com/nvim-orgmode/orgmode/archive/65eed3046dd599f20392bc8b1ec87e98f2eb492c.tar.gz"
   },
   {
@@ -14933,8 +14938,8 @@
     "rev": "72f56f7585903cd7bf92c665351aa585e150af0f",
     "sha256": "sha256-1REgrLOxRgEEXeoB9VCE8c1+x1UlmYvAxEXYphFPR9g=",
     "site": "github.com",
-    "stars_count": 2406,
-    "updated_at": "2026-12-07T20:55:54Z",
+    "stars_count": 2407,
+    "updated_at": "2026-12-13T07:38:23Z",
     "url": "https://github.com/nvim-pack/nvim-spectre/archive/72f56f7585903cd7bf92c665351aa585e150af0f.tar.gz"
   },
   {
@@ -14989,52 +14994,53 @@
     "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
     "sha256": "sha256-N0C11kmUErwFNHd0XUZwJJBLdzuubsFOIfzBi0b1dn0=",
     "site": "github.com",
-    "stars_count": 20036,
-    "updated_at": "2026-12-13T06:44:51Z",
+    "stars_count": 20042,
+    "updated_at": "2026-12-14T06:29:57Z",
     "url": "https://github.com/nvim-telescope/telescope.nvim/archive/1e1bab730218eaf97fce743be3f56e51075928ac.tar.gz"
   },
   {
     "created_at": "2020-02-04T19:00:47Z",
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "description": "A file explorer tree for neovim written in lua",
+    "last_commit_at": "2026-12-14T02:33:13Z",
     "license": "NOASSERTION",
     "owner": "nvim-tree",
     "repo": "nvim-tree.lua",
-    "rev": "3f6d6113c5669518371c38d344ae06891289c67b",
-    "sha256": "sha256-1Ykzl0mG8I9NvaxMyACvAec4PsYlIJExsg6zw0Ak5n8=",
+    "rev": "61f0f36f1bca2447b5c96b7e147c20ad5aa53a70",
+    "sha256": "sha256-/kWUexkqmAXJ/iPFwfmlSjbwrx+4hTxhhLEwd66+4RU=",
     "site": "github.com",
     "stars_count": 8702,
-    "updated_at": "2026-12-12T17:41:08Z",
-    "url": "https://github.com/nvim-tree/nvim-tree.lua/archive/3f6d6113c5669518371c38d344ae06891289c67b.tar.gz"
+    "updated_at": "2026-12-13T19:51:16Z",
+    "url": "https://github.com/nvim-tree/nvim-tree.lua/archive/61f0f36f1bca2447b5c96b7e147c20ad5aa53a70.tar.gz"
   },
   {
     "created_at": "2020-05-29T13:37:01Z",
-    "date": "2026-12-08",
+    "date": "2026-12-13",
     "description": "Provides Nerd Font icons (glyphs) for use by neovim plugins",
+    "last_commit_at": "2026-12-13T23:11:11Z",
     "license": "MIT",
     "owner": "nvim-tree",
     "repo": "nvim-web-devicons",
-    "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
-    "sha256": "sha256-Eoks6WD1hMNygxUHrEXFkNCTxrbbE/KlAEUVN1j/MzA=",
+    "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
+    "sha256": "sha256-LrYtuFeZJumdKWr/NAxYBmqftirY3viP83gluNFXvD4=",
     "site": "github.com",
     "stars_count": 2742,
     "updated_at": "2026-12-12T17:41:10Z",
-    "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/ff24e6b2dca4468aceb55418aa6938273dadb8eb.tar.gz"
+    "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/f7a6f1276208888ccea56ffb0f28cf4262b6b3ba.tar.gz"
   },
   {
     "archived": true,
     "created_at": "2020-04-18T15:24:10Z",
     "date": "2026-12-12",
     "description": "Nvim Treesitter configurations and abstraction layer",
-    "last_commit_at": "2026-12-12T22:51:19Z",
     "license": "Apache-2.0",
     "owner": "nvim-treesitter",
     "repo": "nvim-treesitter",
     "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
     "sha256": "sha256-I5IRT90nM5SKi5NLQwmUVb5tukKzGPa9+6U+PTehyyw=",
     "site": "github.com",
-    "stars_count": 14730,
-    "updated_at": "2026-12-13T06:16:16Z",
+    "stars_count": 14736,
+    "updated_at": "2026-12-14T06:41:30Z",
     "url": "https://github.com/nvim-treesitter/nvim-treesitter/archive/194492ac65136f5ad94e1815624cc8c2c59851c1.tar.gz"
   },
   {
@@ -15145,7 +15151,7 @@
     "sha256": "sha256-khDBF+GgN6jM/nwgPRc2qJm6HaNGOXWPe8/MXHZNN30=",
     "site": "github.com",
     "stars_count": 3801,
-    "updated_at": "2026-12-12T12:56:05Z",
+    "updated_at": "2026-12-13T15:22:06Z",
     "url": "https://github.com/nvimdev/lspsaga.nvim/archive/509a0f9ff1f9f976cdab2744393af4a265dca7d5.tar.gz"
   },
   {
@@ -15200,8 +15206,8 @@
     "rev": "aafc9e8e0afe6bf57580858a2849578d8d8db9e0",
     "sha256": "sha256-JtjJ7nwJc9sI1VUpu7zRChMS54YQULknDPY8PDcwV48=",
     "site": "github.com",
-    "stars_count": 610,
-    "updated_at": "2026-12-12T10:53:18Z",
+    "stars_count": 611,
+    "updated_at": "2026-12-13T21:20:18Z",
     "url": "https://github.com/nvzone/minty/archive/aafc9e8e0afe6bf57580858a2849578d8d8db9e0.tar.gz"
   },
   {
@@ -15320,7 +15326,6 @@
     "created_at": "2025-02-28T17:13:06Z",
     "date": "2026-12-12",
     "description": "Obsidian 🤝 Neovim (actively maintained version)",
-    "last_commit_at": "2026-12-12T13:32:15Z",
     "license": "Apache-2.0",
     "owner": "obsidian-nvim",
     "repo": "obsidian.nvim",
@@ -15459,18 +15464,19 @@
   },
   {
     "created_at": "2023-12-27T17:32:51Z",
-    "date": "2026-12-07",
+    "date": "2026-12-13",
     "description": "✨ AI Coding, Vim Style",
     "homepage": "https://codecompanion.olimorris.dev",
+    "last_commit_at": "2026-12-13T09:37:28Z",
     "license": "Apache-2.0",
     "owner": "olimorris",
     "repo": "codecompanion.nvim",
-    "rev": "aa3b23e01fd192f7fa61edb4e84003102645095f",
-    "sha256": "sha256-DsI9qvjS2IpXhz1U1nqa4U0mHXFvfZClDPvi0T23hyQ=",
+    "rev": "bebdb352dff7d0f220c15fde45d02d51ecdf7f47",
+    "sha256": "sha256-tCMmJVxP+VOPn1dJJcISsow6QNytvPiGWbF7z12lcgg=",
     "site": "github.com",
     "stars_count": 6975,
-    "updated_at": "2026-12-11T02:06:01Z",
-    "url": "https://github.com/olimorris/codecompanion.nvim/archive/aa3b23e01fd192f7fa61edb4e84003102645095f.tar.gz"
+    "updated_at": "2026-12-13T19:28:24Z",
+    "url": "https://github.com/olimorris/codecompanion.nvim/archive/bebdb352dff7d0f220c15fde45d02d51ecdf7f47.tar.gz"
   },
   {
     "created_at": "2021-04-07T17:22:14Z",
@@ -15868,7 +15874,6 @@
     "created_at": "2026-04-10T23:53:15Z",
     "date": "2026-12-12",
     "description": "Neovim 0.12+ native vim.pack package management",
-    "last_commit_at": "2026-12-12T18:33:49Z",
     "license": "Apache-2.0",
     "owner": "plutowang",
     "repo": "nvim.pack",
@@ -16001,8 +16006,8 @@
     "rev": "d894924296162bfb50c6ab753c30c479c100f0e6",
     "sha256": "sha256-J2KfitD2eCpV7PMMhjxmif2U2P+DZdIQvCa+mCxc9y8=",
     "site": "github.com",
-    "stars_count": 95,
-    "updated_at": "2026-12-07T20:17:30Z",
+    "stars_count": 94,
+    "updated_at": "2026-12-13T15:13:59Z",
     "url": "https://github.com/ptdewey/darkearth-nvim/archive/d894924296162bfb50c6ab753c30c479c100f0e6.tar.gz"
   },
   {
@@ -16057,24 +16062,24 @@
     "rev": "4b229445735c394ad9659ab28dc9285a26782356",
     "sha256": "sha256-tbhypUIW1OrNPyNp/97lyaUm4MhCZzB6RC5bOEac/WQ=",
     "site": "github.com",
-    "stars_count": 3423,
-    "updated_at": "2026-12-11T05:06:41Z",
+    "stars_count": 3424,
+    "updated_at": "2026-12-13T07:23:59Z",
     "url": "https://github.com/pwntester/octo.nvim/archive/4b229445735c394ad9659ab28dc9285a26782356.tar.gz"
   },
   {
     "created_at": "2026-12-03T02:24:13Z",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "description": "Run agent as a native buffer",
-    "last_commit_at": "2026-12-13T02:20:13Z",
+    "last_commit_at": "2026-12-14T06:51:21Z",
     "license": "MIT",
     "owner": "pyman666",
     "repo": "agent-buffer.nvim",
-    "rev": "e90c7bafe6d162c103fe21ec078e1b6a6431ce3a",
-    "sha256": "sha256-ays3OvTWYhBSgJlvgJxNPSdcA9O6PhmXzOiDiwv//1U=",
+    "rev": "3309352a895f25801536446897f34493429d42c2",
+    "sha256": "sha256-UOiOeYZV3YK8cfS8GcoN5uyBFSsOqGGpyFZNKH6AmWg=",
     "site": "github.com",
-    "stars_count": 20,
-    "updated_at": "2026-12-12T12:38:36Z",
-    "url": "https://github.com/pyman666/agent-buffer.nvim/archive/e90c7bafe6d162c103fe21ec078e1b6a6431ce3a.tar.gz"
+    "stars_count": 21,
+    "updated_at": "2026-12-14T04:38:18Z",
+    "url": "https://github.com/pyman666/agent-buffer.nvim/archive/3309352a895f25801536446897f34493429d42c2.tar.gz"
   },
   {
     "created_at": "2024-07-02T18:30:50Z",
@@ -16401,17 +16406,18 @@
   },
   {
     "created_at": "2021-03-10T10:23:02Z",
-    "date": "2026-11-19",
+    "date": "2026-12-14",
     "description": "G'day Nvimer, Joyful Gopher: Explore the Feature-Packed Go Plugin for Neovim",
+    "last_commit_at": "2026-12-14T03:02:49Z",
     "license": "MIT",
     "owner": "ray-x",
     "repo": "go.nvim",
-    "rev": "7be72a67e3850d9dae7fd46681c7c8d521e1d98c",
-    "sha256": "sha256-EXWbXJNY6MDpS6hHqU+68+Y60R3feGL0AE979y/A9Xo=",
+    "rev": "660ae9370831211a813cf1bc6022966281ad61fc",
+    "sha256": "sha256-mCU3ty1tVaq3N3VSeUeaYneYhyxWLaVLyeNDW4HT9fo=",
     "site": "github.com",
     "stars_count": 2660,
     "updated_at": "2026-12-12T10:18:18Z",
-    "url": "https://github.com/ray-x/go.nvim/archive/7be72a67e3850d9dae7fd46681c7c8d521e1d98c.tar.gz"
+    "url": "https://github.com/ray-x/go.nvim/archive/660ae9370831211a813cf1bc6022966281ad61fc.tar.gz"
   },
   {
     "created_at": "2021-04-16T02:30:13Z",
@@ -16451,8 +16457,8 @@
     "rev": "48a620e04cfbf8855ce670dd1f980bd680f224cb",
     "sha256": "sha256-iOk3zrZP5qwXDhpt0rENP6m4ljREIXUPzOqs/ztMpcg=",
     "site": "github.com",
-    "stars_count": 1406,
-    "updated_at": "2026-12-12T18:33:46Z",
+    "stars_count": 1405,
+    "updated_at": "2026-12-14T05:09:33Z",
     "url": "https://github.com/ray-x/navigator.lua/archive/48a620e04cfbf8855ce670dd1f980bd680f224cb.tar.gz"
   },
   {
@@ -16522,8 +16528,8 @@
     "rev": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43",
     "sha256": "sha256-akwFGkDAY5urE1wZ3FahO03LMWGp4pK0NE0FXOSJjiw=",
     "site": "github.com",
-    "stars_count": 3402,
-    "updated_at": "2026-12-13T05:53:22Z",
+    "stars_count": 3401,
+    "updated_at": "2026-12-13T19:28:20Z",
     "url": "https://github.com/rcarriga/nvim-dap-ui/archive/cc9dd33aade7f20bae414d0cba163bc60d4d4b43.tar.gz"
   },
   {
@@ -16536,8 +16542,8 @@
     "rev": "8701bece920b38ea289b457f902e2ad184131a5d",
     "sha256": "sha256-56T/jxCo51MubEL9tBnRADGf87OXb+VzWveCu4g4BAQ=",
     "site": "github.com",
-    "stars_count": 3571,
-    "updated_at": "2026-12-08T08:46:26Z",
+    "stars_count": 3570,
+    "updated_at": "2026-12-13T19:28:21Z",
     "url": "https://github.com/rcarriga/nvim-notify/archive/8701bece920b38ea289b457f902e2ad184131a5d.tar.gz"
   },
   {
@@ -16551,7 +16557,7 @@
     "sha256": "sha256-lC4ypgITJx5awusgMXi8rfKe7eFWQxqW1cMm4xEhdjg=",
     "site": "github.com",
     "stars_count": 1296,
-    "updated_at": "2026-12-12T03:14:14Z",
+    "updated_at": "2026-12-14T02:45:10Z",
     "url": "https://github.com/rebelot/heirline.nvim/archive/fae936abb5e0345b85c3a03ecf38525b0828b992.tar.gz"
   },
   {
@@ -16664,8 +16670,8 @@
     "rev": "1d48e090f6d1d53dda9fb5094af3f2006ebbb858",
     "sha256": "sha256-5ubpiAqLMBubU6KnqVukV9lXtoxIJVO3w8VuW7+mnmk=",
     "site": "github.com",
-    "stars_count": 493,
-    "updated_at": "2026-12-12T13:55:51Z",
+    "stars_count": 492,
+    "updated_at": "2026-12-13T20:05:21Z",
     "url": "https://github.com/rgroli/other.nvim/archive/1d48e090f6d1d53dda9fb5094af3f2006ebbb858.tar.gz"
   },
   {
@@ -16860,8 +16866,8 @@
     "rev": "d2d6923c9b9e0e43f0b9b566f261a8b1ae016540",
     "sha256": "sha256-zG+f752wS6Ws5MEyttiZKxEc0F+ODw4blVE01Iz+ecQ=",
     "site": "github.com",
-    "stars_count": 1061,
-    "updated_at": "2026-12-07T14:17:12Z",
+    "stars_count": 1060,
+    "updated_at": "2026-12-13T19:28:21Z",
     "url": "https://github.com/rmagatti/goto-preview/archive/d2d6923c9b9e0e43f0b9b566f261a8b1ae016540.tar.gz"
   },
   {
@@ -16944,8 +16950,8 @@
     "rev": "337ecfadb8bf005050990bf2f624dc4fc828dabd",
     "sha256": "sha256-8JKQ9qBA2IHWh+N3sHo86oYWxwPkie6Ts/Ee62aeayk=",
     "site": "github.com",
-    "stars_count": 2735,
-    "updated_at": "2026-12-12T23:54:26Z",
+    "stars_count": 2733,
+    "updated_at": "2026-12-14T05:09:02Z",
     "url": "https://github.com/romgrk/barbar.nvim/archive/337ecfadb8bf005050990bf2f624dc4fc828dabd.tar.gz"
   },
   {
@@ -17112,8 +17118,8 @@
     "rev": "fa6318fc6676294bff0fd56ae8e8f9552be1ac7e",
     "sha256": "sha256-z+rvcr05IqlRROw5U+8fx3APLG71/P7HYA+ZUYGwKng=",
     "site": "github.com",
-    "stars_count": 216,
-    "updated_at": "2026-12-07T20:39:29Z",
+    "stars_count": 215,
+    "updated_at": "2026-12-13T08:11:08Z",
     "url": "https://github.com/sQVe/sort.nvim/archive/fa6318fc6676294bff0fd56ae8e8f9552be1ac7e.tar.gz"
   },
   {
@@ -17126,8 +17132,8 @@
     "rev": "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
     "sha256": "sha256-E5DaVqGdViGzB1/JMthedQOUTDU/zl+9mW1jQ0ZGHkA=",
     "site": "github.com",
-    "stars_count": 770,
-    "updated_at": "2026-12-11T12:15:38Z",
+    "stars_count": 771,
+    "updated_at": "2026-12-13T07:46:32Z",
     "url": "https://github.com/saadparwaiz1/cmp_luasnip/archive/98d9cb5c2c38532bd9bdb481067b20fea8f32e90.tar.gz"
   },
   {
@@ -17157,7 +17163,7 @@
     "sha256": "sha256-yUp6F4ZOIR6B3HqSPvHin9bvjkkszX4MJzzuhLn6SOI=",
     "site": "github.com",
     "stars_count": 6706,
-    "updated_at": "2026-12-12T21:33:20Z",
+    "updated_at": "2026-12-14T01:27:31Z",
     "url": "https://github.com/saghen/blink.cmp/archive/548789e0c5c799405d78fca3c89b2f855c1e5d10.tar.gz"
   },
   {
@@ -17295,8 +17301,8 @@
     "rev": "b023c5280b16fe2366f5e779d8d2756b3e5ee9c3",
     "sha256": "sha256-/ouWmlPgMbdJTNhX0J3RZ0qsorp9/uzD8vTwl2SSGrg=",
     "site": "github.com",
-    "stars_count": 1951,
-    "updated_at": "2026-12-07T17:53:10Z",
+    "stars_count": 1950,
+    "updated_at": "2026-12-14T06:08:38Z",
     "url": "https://github.com/sainnhe/sonokai/archive/b023c5280b16fe2366f5e779d8d2756b3e5ee9c3.tar.gz"
   },
   {
@@ -17408,8 +17414,8 @@
     "rev": "89c74770e585bf0bd9863892b1e6c3a98a0e610a",
     "sha256": "sha256-7+NR871b/QlfTnsum3b2brFthOoOoxj3MaxwrZqpJ9g=",
     "site": "github.com",
-    "stars_count": 48,
-    "updated_at": "2026-12-11T23:27:58Z",
+    "stars_count": 50,
+    "updated_at": "2026-12-13T12:28:00Z",
     "url": "https://github.com/sammaji/markdown-preview.nvim/archive/89c74770e585bf0bd9863892b1e6c3a98a0e610a.tar.gz"
   },
   {
@@ -17552,7 +17558,7 @@
     "sha256": "sha256-zXc8rKgoMuuTbFSuFEjvaqckOhCFn4aH5bWpcmbeYNI=",
     "site": "github.com",
     "stars_count": 1443,
-    "updated_at": "2026-12-13T05:03:46Z",
+    "updated_at": "2026-12-14T03:19:40Z",
     "url": "https://github.com/scottmckendry/cyberdream.nvim/archive/39dad901aded43828feb6fbc4f76c8260130fc63.tar.gz"
   },
   {
@@ -17679,8 +17685,8 @@
     "rev": "c8fd09491f66be7b8efb7e95d56ed587e2028bff",
     "sha256": "sha256-64Swf2CbFhdtm0G8cR9oAU8XLsCKmT4TxBLHS9viB6E=",
     "site": "github.com",
-    "stars_count": 975,
-    "updated_at": "2026-12-11T00:07:08Z",
+    "stars_count": 974,
+    "updated_at": "2026-12-13T19:28:23Z",
     "url": "https://github.com/shortcuts/no-neck-pain.nvim/archive/c8fd09491f66be7b8efb7e95d56ed587e2028bff.tar.gz"
   },
   {
@@ -17696,7 +17702,7 @@
     "sha256": "sha256-h5qWT0U9HfDBwlezeXw3kKgK/tw9yUTyM0pu+WDiAIE=",
     "site": "github.com",
     "stars_count": 28583,
-    "updated_at": "2026-12-12T22:26:39Z",
+    "updated_at": "2026-12-13T22:32:53Z",
     "url": "https://github.com/siduck76/NvChad/archive/87d6a41ec07ab995de912a892749b6b4805ad2b3.tar.gz"
   },
   {
@@ -17864,8 +17870,8 @@
     "rev": "fc8c36d7e5b96945fbc52af7029facc317a47377",
     "sha256": "sha256-uB9cohOme2Cg7hhe+EReF3vbyJetpkisuVSEB9Lecv8=",
     "site": "github.com",
-    "stars_count": 538,
-    "updated_at": "2026-12-03T12:50:50Z",
+    "stars_count": 537,
+    "updated_at": "2026-12-13T08:12:09Z",
     "url": "https://github.com/smjonas/live-command.nvim/archive/fc8c36d7e5b96945fbc52af7029facc317a47377.tar.gz"
   },
   {
@@ -17892,8 +17898,8 @@
     "rev": "6e83486f351066e38c3ae9daad2a4f01dfb262ad",
     "sha256": "sha256-tQjpuK0YcNNGA0K9rywi8ScOQKTGAt8H3MStvdn8q3o=",
     "site": "github.com",
-    "stars_count": 809,
-    "updated_at": "2026-12-12T12:55:59Z",
+    "stars_count": 808,
+    "updated_at": "2026-12-13T08:11:05Z",
     "url": "https://github.com/smoka7/hop.nvim/archive/6e83486f351066e38c3ae9daad2a4f01dfb262ad.tar.gz"
   },
   {
@@ -18010,18 +18016,18 @@
   },
   {
     "created_at": "2023-08-19T14:23:58Z",
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "description": "A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Nix, and GitHub (no netrw required).",
-    "last_commit_at": "2026-12-12T09:46:57Z",
+    "last_commit_at": "2026-12-14T05:44:30Z",
     "license": "MIT",
     "owner": "sontungexpt",
     "repo": "url-open",
-    "rev": "b2d830f13599aa58008cff456783f1377ce1ac14",
-    "sha256": "sha256-Ke2jbQL/lkhbTD9hVeKxlGZkRHvkzD7wjrvBv79wUtU=",
+    "rev": "bbf78eb3953e5ab8b64eee49fd7e18daf1bde37d",
+    "sha256": "sha256-ATNGFh7R2YgxQJYCeBjfcN/dpI+uqwRzVTnW1yyToaY=",
     "site": "github.com",
     "stars_count": 115,
     "updated_at": "2026-12-12T11:30:36Z",
-    "url": "https://github.com/sontungexpt/url-open/archive/b2d830f13599aa58008cff456783f1377ce1ac14.tar.gz"
+    "url": "https://github.com/sontungexpt/url-open/archive/bbf78eb3953e5ab8b64eee49fd7e18daf1bde37d.tar.gz"
   },
   {
     "created_at": "2025-06-14T13:43:44Z",
@@ -18039,17 +18045,18 @@
   },
   {
     "created_at": "2024-01-29T01:00:46Z",
-    "date": "2026-12-09",
+    "date": "2026-12-13",
     "description": "The main theme for stinvim  Easy to use, easy to config, easy to extend.",
+    "last_commit_at": "2026-12-13T09:55:30Z",
     "license": "MIT",
     "owner": "sontungexpt",
     "repo": "witch",
-    "rev": "6d367c1241b84f1f62c8795c6bd0362fb3df273d",
-    "sha256": "sha256-36nAy31FTQ0p+fxTh1CdgF0tawGUm5j97qs4IQiXzAo=",
+    "rev": "c998f8660ae8ecc558fe1fd6ce1beff09ccb43a8",
+    "sha256": "sha256-5oGrFHLDehtqvUuK8m6F7XT5tc9YzFvryx7KlS2q5zk=",
     "site": "github.com",
-    "stars_count": 90,
-    "updated_at": "2026-12-09T17:00:41Z",
-    "url": "https://github.com/sontungexpt/witch/archive/6d367c1241b84f1f62c8795c6bd0362fb3df273d.tar.gz"
+    "stars_count": 91,
+    "updated_at": "2026-12-13T12:12:42Z",
+    "url": "https://github.com/sontungexpt/witch/archive/c998f8660ae8ecc558fe1fd6ce1beff09ccb43a8.tar.gz"
   },
   {
     "created_at": "2024-02-14T04:59:14Z",
@@ -18109,17 +18116,18 @@
   },
   {
     "created_at": "2024-11-15T10:13:12Z",
-    "date": "2026-10-04",
+    "date": "2026-12-13",
     "description": "🌠 Neovim plugin to animate the cursor with a smear effect in all terminals",
+    "last_commit_at": "2026-12-13T21:35:37Z",
     "license": "GPL-3.0",
     "owner": "sphamba",
     "repo": "smear-cursor.nvim",
-    "rev": "f6cb57c342268177f719acc3968b9d8de3ecc969",
-    "sha256": "sha256-2xot62/KBFO/3RG8A+PHcuckE391sUdNPJxPJDsKliI=",
+    "rev": "6e3a68eae2d2a595d5b39b794f944b5240b002b8",
+    "sha256": "sha256-rBSH0pPIe98xJ9r3dW9l4Ukg9YyrZWZ0GsuDVWPH1c4=",
     "site": "github.com",
     "stars_count": 2098,
     "updated_at": "2026-12-10T18:21:01Z",
-    "url": "https://github.com/sphamba/smear-cursor.nvim/archive/f6cb57c342268177f719acc3968b9d8de3ecc969.tar.gz"
+    "url": "https://github.com/sphamba/smear-cursor.nvim/archive/6e3a68eae2d2a595d5b39b794f944b5240b002b8.tar.gz"
   },
   {
     "created_at": "2024-08-23T19:06:25Z",
@@ -18179,45 +18187,48 @@
   },
   {
     "created_at": "2023-08-25T03:31:42Z",
-    "date": "2026-12-09",
+    "date": "2026-12-13",
     "description": "Lightweight yet powerful formatter plugin for Neovim",
+    "last_commit_at": "2026-12-13T15:30:27Z",
     "license": "MIT",
     "owner": "stevearc",
     "repo": "conform.nvim",
-    "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
-    "sha256": "sha256-mFa+jCQyGp8TeC4OOKkNn2sYsXdIQSR51aYqh3uvKcI=",
+    "rev": "d016443b1275c990cb7b278777e1129ee403191f",
+    "sha256": "sha256-1oN7dVpT6/5XT8RGW5d0NBUFP/jpgdxfWhvRBTwBqMM=",
     "site": "github.com",
-    "stars_count": 5580,
-    "updated_at": "2026-12-13T06:29:08Z",
-    "url": "https://github.com/stevearc/conform.nvim/archive/a4938f667f36de219b97becb363c6d2296150ef2.tar.gz"
+    "stars_count": 5590,
+    "updated_at": "2026-12-14T07:12:16Z",
+    "url": "https://github.com/stevearc/conform.nvim/archive/d016443b1275c990cb7b278777e1129ee403191f.tar.gz"
   },
   {
     "created_at": "2022-12-15T07:35:18Z",
-    "date": "2026-12-09",
+    "date": "2026-12-13",
     "description": "Neovim file explorer: edit your filesystem like a buffer",
+    "last_commit_at": "2026-12-13T15:46:03Z",
     "license": "MIT",
     "owner": "stevearc",
     "repo": "oil.nvim",
-    "rev": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
-    "sha256": "sha256-fF9weglzlmrVzZq4q6uOQTy/gM7JO+c8Luc2dIh+BzI=",
+    "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
+    "sha256": "sha256-+kqxjIKbOkrUWUGBjE9Qm2qp+k+yJwBXZCOaYkGlYNM=",
     "site": "github.com",
-    "stars_count": 7151,
-    "updated_at": "2026-12-13T06:35:16Z",
-    "url": "https://github.com/stevearc/oil.nvim/archive/a4f13bead0adbae0744ed8b9920144c9852e8a0f.tar.gz"
+    "stars_count": 7162,
+    "updated_at": "2026-12-14T07:05:53Z",
+    "url": "https://github.com/stevearc/oil.nvim/archive/4111fbea7a68b1f64527f3e531f78be895b286ee.tar.gz"
   },
   {
     "created_at": "2022-05-18T00:03:58Z",
-    "date": "2026-12-09",
+    "date": "2026-12-13",
     "description": "A task runner and job management plugin for Neovim",
+    "last_commit_at": "2026-12-13T15:47:19Z",
     "license": "MIT",
     "owner": "stevearc",
     "repo": "overseer.nvim",
-    "rev": "0c2e3e4d78ef2a816a994389146ffcdeebb8938c",
-    "sha256": "sha256-BnFj6Nds8eaVwaISxM61zcymh8yCEvluUfKmWQr7Uxg=",
+    "rev": "7ce566643eab52317c8444ccb99e812da0f85b20",
+    "sha256": "sha256-Ch/9QKp1VaciYAfdg+OHLLL2isbgncFSDHVKGwF3Fh4=",
     "site": "github.com",
-    "stars_count": 1962,
-    "updated_at": "2026-12-12T17:41:15Z",
-    "url": "https://github.com/stevearc/overseer.nvim/archive/0c2e3e4d78ef2a816a994389146ffcdeebb8938c.tar.gz"
+    "stars_count": 1961,
+    "updated_at": "2026-12-13T08:10:45Z",
+    "url": "https://github.com/stevearc/overseer.nvim/archive/7ce566643eab52317c8444ccb99e812da0f85b20.tar.gz"
   },
   {
     "created_at": "2024-07-26T22:22:24Z",
@@ -18355,8 +18366,8 @@
     "rev": "b2fd7066a1be273ac98ec8cbeef2898912118d06",
     "sha256": "sha256-ipdK+QHLSHxvwnMiM1SZxK01MXYR0b+yjrGzv7xtjDE=",
     "site": "github.com",
-    "stars_count": 255,
-    "updated_at": "2026-12-07T19:11:43Z",
+    "stars_count": 254,
+    "updated_at": "2026-12-13T08:10:40Z",
     "url": "https://github.com/tadmccorkle/markdown.nvim/archive/b2fd7066a1be273ac98ec8cbeef2898912118d06.tar.gz"
   },
   {
@@ -18510,8 +18521,8 @@
     "rev": "759be78d722e306e4a3aac9cc0738f1be86a1ab8",
     "sha256": "sha256-bY0Qoj+BF2Fio/RO4cO5AN19/ArNNpYkMleWKNGNb3Q=",
     "site": "github.com",
-    "stars_count": 386,
-    "updated_at": "2026-12-08T13:21:13Z",
+    "stars_count": 387,
+    "updated_at": "2026-12-13T18:41:26Z",
     "url": "https://github.com/tanvirtin/monokai.nvim/archive/759be78d722e306e4a3aac9cc0738f1be86a1ab8.tar.gz"
   },
   {
@@ -18714,7 +18725,6 @@
     "created_at": "2026-11-22T06:25:57Z",
     "date": "2026-12-09",
     "description": "Review what Claude Code or Codex changed, side by side in Neovim, and have the agent answer each comment.",
-    "last_commit_at": "2026-12-09T18:23:29Z",
     "license": "MIT",
     "owner": "therestlesscat",
     "repo": "agent-review.nvim",
@@ -18918,7 +18928,7 @@
     "sha256": "sha256-qdZhHVoS4QZ0zgGiOmN0E+h3lpe9tlDJ7UaHznUrxc8=",
     "site": "github.com",
     "stars_count": 134,
-    "updated_at": "2026-11-14T01:52:01Z",
+    "updated_at": "2026-12-13T18:15:07Z",
     "url": "https://github.com/tokiory/neovim-boilerplate/archive/b95f10200fe3d3d7b5297d5d0160f39fcaf239d0.tar.gz"
   },
   {
@@ -19000,8 +19010,8 @@
     "rev": "5820d937d5414baea5f586dc2a3d912a74636e5b",
     "sha256": "sha256-DqQy8QwSP5ujgSlxRRuQkquv9UNOlDiFjhdwdBaDXV4=",
     "site": "github.com",
-    "stars_count": 877,
-    "updated_at": "2026-11-28T15:41:33Z",
+    "stars_count": 876,
+    "updated_at": "2026-12-13T08:10:37Z",
     "url": "https://github.com/toppair/peek.nvim/archive/5820d937d5414baea5f586dc2a3d912a74636e5b.tar.gz"
   },
   {
@@ -19333,16 +19343,16 @@
     "date": "2026-12-13",
     "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
     "homepage": "https://vshulcz.github.io/deja-vu/",
-    "last_commit_at": "2026-12-13T06:05:04Z",
+    "last_commit_at": "2026-12-13T21:10:50Z",
     "license": "MIT",
     "owner": "vshulcz",
     "repo": "deja-vu",
-    "rev": "3bc6d373dc95976e6512aa2b8fbc47f4e18ba0fb",
-    "sha256": "sha256-nC3rvXRILggpN3bN9/aEQshRM19X74wUd2ORPk/br7U=",
+    "rev": "6c8ebfb8e8a22e0a7f4c685fdce3595e6778e262",
+    "sha256": "sha256-g7iLJa6cTKY/kAyrh6vnB8DQHQLRw9GFCcqps92Qi8c=",
     "site": "github.com",
-    "stars_count": 1820,
-    "updated_at": "2026-12-13T06:43:32Z",
-    "url": "https://github.com/vshulcz/deja-vu/archive/3bc6d373dc95976e6512aa2b8fbc47f4e18ba0fb.tar.gz"
+    "stars_count": 1842,
+    "updated_at": "2026-12-14T07:10:53Z",
+    "url": "https://github.com/vshulcz/deja-vu/archive/6c8ebfb8e8a22e0a7f4c685fdce3595e6778e262.tar.gz"
   },
   {
     "created_at": "2021-08-01T21:14:49Z",
@@ -19383,8 +19393,8 @@
     "rev": "85f295e43550bc968b66d95d8bfd6e12bb17df08",
     "sha256": "sha256-wnG1A5vx9gPlMN3V7BFDRNShHpF92A0P/W/YgueA5MU=",
     "site": "github.com",
-    "stars_count": 736,
-    "updated_at": "2026-12-11T01:42:38Z",
+    "stars_count": 735,
+    "updated_at": "2026-12-14T02:28:49Z",
     "url": "https://github.com/vyfor/cord.nvim/archive/85f295e43550bc968b66d95d8bfd6e12bb17df08.tar.gz"
   },
   {
@@ -19454,8 +19464,8 @@
     "rev": "d92ca41e9c330f45c1b854a80c89c8488a9d730c",
     "sha256": "sha256-XY0pHWgvPOooBU44t0mVNilKAnFk2am3KB14sR7jp/g=",
     "site": "github.com",
-    "stars_count": 729,
-    "updated_at": "2026-12-11T03:25:48Z",
+    "stars_count": 728,
+    "updated_at": "2026-12-13T08:10:34Z",
     "url": "https://github.com/willothy/flatten.nvim/archive/d92ca41e9c330f45c1b854a80c89c8488a9d730c.tar.gz"
   },
   {
@@ -19488,17 +19498,18 @@
   },
   {
     "created_at": "2026-02-19T16:59:55Z",
-    "date": "2026-11-21",
+    "date": "2026-12-13",
     "description": "A single command palette with prefix based pickers for Neovim",
+    "last_commit_at": "2026-12-13T23:49:47Z",
     "license": "MIT",
     "owner": "willyelm",
     "repo": "pulse.nvim",
-    "rev": "77f2414fd2279e3f6cc300f86bc8d0a718a52472",
-    "sha256": "sha256-LVI7ZNcxEGrVNgzLiQPmTZbmKqi5enWfuRk8ygbiHNY=",
+    "rev": "fedfbf466526cea7fb1cba11258a49425ed4787a",
+    "sha256": "sha256-EPia12XbCUOhFdakzNeyoVg/pYAvh63QJtCIDSAQvk8=",
     "site": "github.com",
     "stars_count": 49,
     "updated_at": "2026-11-03T10:50:38Z",
-    "url": "https://github.com/willyelm/pulse.nvim/archive/77f2414fd2279e3f6cc300f86bc8d0a718a52472.tar.gz"
+    "url": "https://github.com/willyelm/pulse.nvim/archive/fedfbf466526cea7fb1cba11258a49425ed4787a.tar.gz"
   },
   {
     "created_at": "2021-01-10T02:11:54Z",
@@ -19510,8 +19521,8 @@
     "rev": "3172f40c16563db871a58f20d205c710ad782311",
     "sha256": "sha256-kYNSyhEu9O9hqiv9CvfZjUHI4MR0SF0mQRkrWbPons0=",
     "site": "github.com",
-    "stars_count": 4115,
-    "updated_at": "2026-12-12T13:35:39Z",
+    "stars_count": 4116,
+    "updated_at": "2026-12-14T00:25:41Z",
     "url": "https://github.com/windwp/nvim-autopairs/archive/3172f40c16563db871a58f20d205c710ad782311.tar.gz"
   },
   {
@@ -19530,17 +19541,18 @@
   },
   {
     "created_at": "2021-03-08T00:59:23Z",
-    "date": "2026-10-03",
+    "date": "2026-12-13",
     "description": "Use treesitter to auto close and auto rename html tag",
+    "last_commit_at": "2026-12-13T23:25:35Z",
     "license": "MIT",
     "owner": "windwp",
     "repo": "nvim-ts-autotag",
-    "rev": "d7220b55e16ed3c04e88086256def5d282429493",
-    "sha256": "sha256-YlKuzwEaIeNVbiqc6ZzcMaQYUnTfGPfTd/MBe8PL4zY=",
+    "rev": "dbecc3dacf47cfb6a68c444fc2243034986a61ee",
+    "sha256": "sha256-5pPgBg/e74EM8mdVze9i2uET3gRL3bDb68afonnpSMs=",
     "site": "github.com",
-    "stars_count": 2135,
-    "updated_at": "2026-12-09T00:38:02Z",
-    "url": "https://github.com/windwp/nvim-ts-autotag/archive/d7220b55e16ed3c04e88086256def5d282429493.tar.gz"
+    "stars_count": 2134,
+    "updated_at": "2026-12-13T22:09:03Z",
+    "url": "https://github.com/windwp/nvim-ts-autotag/archive/dbecc3dacf47cfb6a68c444fc2243034986a61ee.tar.gz"
   },
   {
     "created_at": "2021-05-14T08:43:09Z",
@@ -19628,19 +19640,19 @@
   },
   {
     "created_at": "2026-02-02T11:12:57Z",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "description": "Your Personal AI Agent, Native to Neovim.",
     "homepage": "https://nvim.chat/",
-    "last_commit_at": "2026-12-13T07:02:07Z",
+    "last_commit_at": "2026-12-14T04:05:33Z",
     "license": "GPL-3.0",
     "owner": "wsdjeg",
     "repo": "chat.nvim",
-    "rev": "93c2feedf433436c74c5d9defc6a48e35900f883",
-    "sha256": "sha256-8fyK5FQ/EHLef4iBoGcMz71H5qDYFEMHcg/wdVj0tSU=",
+    "rev": "9c95b68f2ead4026dc12f664bc5e08c88fd417d1",
+    "sha256": "sha256-dFtxtL6UpxXR4TPbaA1awckKEeQjdDFWsv+mbTaNDE8=",
     "site": "github.com",
     "stars_count": 18,
     "updated_at": "2026-12-08T13:50:28Z",
-    "url": "https://github.com/wsdjeg/chat.nvim/archive/93c2feedf433436c74c5d9defc6a48e35900f883.tar.gz"
+    "url": "https://github.com/wsdjeg/chat.nvim/archive/9c95b68f2ead4026dc12f664bc5e08c88fd417d1.tar.gz"
   },
   {
     "created_at": "2025-02-26T16:18:08Z",
@@ -19756,17 +19768,18 @@
   },
   {
     "created_at": "2025-10-05T14:06:29Z",
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "description": "highly customizable and extensible Neovim fuzzy finder",
+    "last_commit_at": "2026-12-13T23:39:43Z",
     "license": "GPL-3.0",
     "owner": "wsdjeg",
     "repo": "picker.nvim",
-    "rev": "0ecb5930183ce04f3ecc16bab3ae698a4e333809",
-    "sha256": "sha256-DT0s05sSmQQzeLlfY+AiqOHevs2BLgZednG01MyQjSI=",
+    "rev": "356e8e430a76986be4cf09ec12a169f39341fc53",
+    "sha256": "sha256-CuqDK4w3dptBFYW5J8YpL792PhGuRIFyctoC7SFK7Ic=",
     "site": "github.com",
     "stars_count": 45,
     "updated_at": "2026-11-22T13:49:44Z",
-    "url": "https://github.com/wsdjeg/picker.nvim/archive/0ecb5930183ce04f3ecc16bab3ae698a4e333809.tar.gz"
+    "url": "https://github.com/wsdjeg/picker.nvim/archive/356e8e430a76986be4cf09ec12a169f39341fc53.tar.gz"
   },
   {
     "created_at": "2025-02-19T15:50:36Z",
@@ -19924,18 +19937,19 @@
   },
   {
     "created_at": "2026-09-24T03:24:41Z",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "description": "Org mode for neovim",
     "homepage": "https://org-nvim.com",
+    "last_commit_at": "2026-12-14T00:22:44Z",
     "license": "MIT",
     "owner": "xheisenbugx",
     "repo": "org.nvim",
-    "rev": "5e5fbe15dc4924b1f0b407f79d8598bab2d3ce70",
-    "sha256": "sha256-MgoGVwlp53IniBbKTCprpI7ANcAyTT5uSlqdB+13BLY=",
+    "rev": "21ca192119cd0dd0169ebee77833bcdc9ead3138",
+    "sha256": "sha256-v7R0wmabpl5vrBaRITyvssHqgpJyD3MvMRqPYB8HFXA=",
     "site": "github.com",
-    "stars_count": 161,
-    "updated_at": "2026-12-11T20:51:55Z",
-    "url": "https://github.com/xheisenbugx/org.nvim/archive/5e5fbe15dc4924b1f0b407f79d8598bab2d3ce70.tar.gz"
+    "stars_count": 162,
+    "updated_at": "2026-12-14T05:21:26Z",
+    "url": "https://github.com/xheisenbugx/org.nvim/archive/21ca192119cd0dd0169ebee77833bcdc9ead3138.tar.gz"
   },
   {
     "created_at": "2026-05-15T02:14:03Z",
@@ -20045,8 +20059,8 @@
     "rev": "3f68565db08377c070a252e6dbd0a5e368e1c72a",
     "sha256": "sha256-CUA2LREPWpUXK+IeAv1DLTIi/rOKWAjesxlfYYxGh2c=",
     "site": "github.com",
-    "stars_count": 42,
-    "updated_at": "2026-12-12T06:27:53Z",
+    "stars_count": 41,
+    "updated_at": "2026-12-13T07:55:09Z",
     "url": "https://github.com/y3owk1n/nvs/archive/3f68565db08377c070a252e6dbd0a5e368e1c72a.tar.gz"
   },
   {
@@ -20226,8 +20240,8 @@
     "rev": "92c96c6d2187979f59c2c84a745eda91d7d46462",
     "sha256": "sha256-pQpTPJLGZAmnbwtueBkJGGw3AZd2x6J49/AAWWqdF48=",
     "site": "github.com",
-    "stars_count": 15,
-    "updated_at": "2026-11-18T12:15:30Z",
+    "stars_count": 16,
+    "updated_at": "2026-12-14T07:01:08Z",
     "url": "https://github.com/yaocccc/visual-multi.nvim/archive/92c96c6d2187979f59c2c84a745eda91d7d46462.tar.gz"
   },
   {
@@ -20284,8 +20298,8 @@
     "rev": "ca06d157279e658a3c585750dc1c92711b7bb1ba",
     "sha256": "sha256-vKmLynykzUX51HaYSJ5XlfOAFRbP4fyaiCU2Hwm3THg=",
     "site": "github.com",
-    "stars_count": 18219,
-    "updated_at": "2026-12-13T02:42:21Z",
+    "stars_count": 18218,
+    "updated_at": "2026-12-13T19:28:25Z",
     "url": "https://github.com/yetone/avante.nvim/archive/ca06d157279e658a3c585750dc1c92711b7bb1ba.tar.gz"
   },
   {
@@ -20473,8 +20487,8 @@
     "rev": "b14d96efe80058c865ab2935914ca372fcd58740",
     "sha256": "sha256-QEb1miVkqURb9L3syUF522EwpZSzVwhs2RzSH1Hx+/4=",
     "site": "github.com",
-    "stars_count": 18,
-    "updated_at": "2026-12-01T13:26:13Z",
+    "stars_count": 17,
+    "updated_at": "2026-12-13T14:09:39Z",
     "url": "https://github.com/zachyarbrough/anchor.nvim/archive/b14d96efe80058c865ab2935914ca372fcd58740.tar.gz"
   },
   {
@@ -20502,8 +20516,8 @@
     "rev": "e32af8b7a41e3fc8f57e6735d3a75973b32bbab1",
     "sha256": "sha256-wGOavJbwcB1ZYx/R5fPYWmySYgtqlGyluWtVSGLOLQY=",
     "site": "github.com",
-    "stars_count": 4099,
-    "updated_at": "2026-12-12T10:18:33Z",
+    "stars_count": 4097,
+    "updated_at": "2026-12-14T06:41:48Z",
     "url": "https://github.com/zbirenbaum/copilot.lua/archive/e32af8b7a41e3fc8f57e6735d3a75973b32bbab1.tar.gz"
   },
   {
@@ -20615,8 +20629,8 @@
     "rev": "054a121d262a11f2e76a3966e14815141f0b6174",
     "sha256": "sha256-KiJUOkmlbRke/0ds+dK9V2vIRoyByIkRMFYxYhOWOXA=",
     "site": "github.com",
-    "stars_count": 873,
-    "updated_at": "2026-12-11T04:49:29Z",
+    "stars_count": 874,
+    "updated_at": "2026-12-13T15:51:13Z",
     "url": "https://github.com/zk-org/zk-nvim/archive/054a121d262a11f2e76a3966e14815141f0b6174.tar.gz"
   },
   {
