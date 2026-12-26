@@ -2,7 +2,7 @@
   description = "A Nix flake providing the Awesome Neovim plugins";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     systems.url = "github:nix-systems/triplet";
   };
   outputs = args: import ./nix args;

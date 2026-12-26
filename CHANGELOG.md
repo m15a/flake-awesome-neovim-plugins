@@ -11,6 +11,10 @@ number is not noted here since it will be used for rolling release.
 
 ## [Unreleased]
 
+### Changed
+
+- Replace GitHub nixpkgs input with tarball
+
 ## [0.4.0] - 2026-07-19
 
 ### Added
